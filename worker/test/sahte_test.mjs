@@ -13,6 +13,7 @@ let gundemYok = false; // perşembeden önce gundem.json henüz yoksa
 let dunyaYok = false; // ilk cumartesiden önce dunya.json henüz yoksa
 const dunya = JSON.parse(fs.readFileSync(new URL("./dunya_ornek.json", import.meta.url)));
 let geminiYogun = false; // tüm Gemini modelleri 503 versin
+let geminiZamanAsimi = false; // tüm Gemini çağrıları zaman aşımına uğrasın
 let detayDosyasi = null; // pazartesi hazırlanan detay.json (null: henüz yok)
 globalThis.fetch = async (url, opt = {}) => {
   url = String(url);
@@ -28,6 +29,10 @@ globalThis.fetch = async (url, opt = {}) => {
     const metod = url.split("/").pop();
     giden.push({ metod, govde: JSON.parse(opt.body) });
     return json({ ok: true, result: {} });
+  }
+  if (url.includes("generativelanguage") && geminiZamanAsimi) {
+    giden.push({ metod: "GEMINI_ZAMAN_ASIMI", sinyal: opt.signal instanceof AbortSignal });
+    throw new DOMException("The operation was aborted due to timeout", "TimeoutError");
   }
   if (url.includes("generativelanguage") && geminiYogun) {
     giden.push({ metod: "GEMINI_503", model: url.split("/models/")[1].split(":")[0] });
@@ -210,8 +215,8 @@ geminiYogun = true;
 kv.delete("detay:42776522");
 giden.length = 0; await gonder(tik(111, "d:42776522"));
 const gemDenenen = [...new Set(giden.filter((g) => g.metod === "GEMINI_503").map((g) => g.model))];
-kontrol("Gemini yoğunken önce güçlü Gemini modelleri denendi", ["gemini-flash-latest", "gemini-3.7-flash", "gemini-3.5-flash"].every((m) => gemDenenen.includes(m)));
-kontrol("Lite modellerden önce Google dışı yedeğe geçildi", !gemDenenen.some((m) => m.includes("lite")));
+kontrol("Gemini 503 verince diğer Gemini modelleri beklenmeden Google dışı yedeğe geçildi", JSON.stringify(gemDenenen) === '["gemini-flash-latest"]');
+kontrol("503'te aynı Gemini modeli ikinci kez denenmedi", giden.filter((g) => g.metod === "GEMINI_503").length === 1);
 const groq = giden.find((g) => g.metod === "GROQ");
 kontrol("Sonra Groq'a JSON modu ve şemayla gidildi", groq && groq.json === "json_object" && groq.semaVar);
 kontrol("Groq yanıtıyla ayrıntılı özet gönderildi", giden.some((g) => g.metod === "sendMessage" && g.govde.text.includes("Groq özeti")));
@@ -230,8 +235,38 @@ kv.delete("detay:42776522");
 giden.length = 0;
 await worker.fetch(new Request("https://bot.example/telegram", { method: "POST", headers: { "X-Telegram-Bot-Api-Secret-Token": "S" }, body: JSON.stringify(tik(111, "d:42776522")) }), { ...env, GROQ_API_KEY: "" }, {});
 kontrol("Hepsi yoğunken kullanıcıya açıklama", giden.some((g) => g.govde?.text?.includes("yanıt vermiyor")));
+kontrol("Groq/Workers AI yokken tüm Gemini modelleri sırayla denendi", new Set(giden.filter((g) => g.metod === "GEMINI_503").map((g) => g.model)).size === 5);
 geminiYogun = false;
 globalThis.setTimeout = eskiZamanlayici;
+
+// 24b) Gemini zaman aşımına uğrarsa (yanıtsız) Workers AI'a geçilir; Telegram işi beklemeden "ok" alır
+geminiZamanAsimi = true;
+kv.delete("detay:42776522"); kv.delete("kilit:42776522");
+let aiBitir; const aiBekle = new Promise((ok) => { aiBitir = ok; });
+const bekleyenler = [];
+const yavasAiEnv = { ...env, GROQ_API_KEY: "", TELEGRAM_BEKLEME_SN: "0", AI: { run: async () => {
+  await aiBekle;
+  return { response: { baslik_tr: "Workers AI başlığı", tek_cumle: "Workers AI özeti", tasarim: "RCT",
+    ana_bulgular: ["HR 0,8"], sinirliliklar: ["Tek merkez"], pratige_etkisi: "Sınırlı" } };
+} } };
+giden.length = 0;
+const yanit = await worker.fetch(new Request("https://bot.example/telegram", { method: "POST",
+  headers: { "X-Telegram-Bot-Api-Secret-Token": "S" }, body: JSON.stringify(tik(111, "d:42776522")) }),
+  yavasAiEnv, { waitUntil: (p) => bekleyenler.push(p) });
+kontrol("/telegram işi beklemeden 'ok' döndü", yanit.status === 200 && (await yanit.text()) === "ok" &&
+  bekleyenler.length === 1 && !giden.some((g) => g.metod === "sendMessage"));
+aiBitir(); await Promise.all(bekleyenler);
+const zamanAsimlari = giden.filter((g) => g.metod === "GEMINI_ZAMAN_ASIMI");
+kontrol("Gemini çağrısı süre sınırıyla (signal) yapıldı", zamanAsimlari.length > 0 && zamanAsimlari.every((g) => g.sinyal));
+kontrol("Zaman aşımında diğer Gemini modelleri beklenmeden Workers AI'a geçildi", zamanAsimlari.length === 1);
+kontrol("Arka plandaki iş Workers AI özetini gönderdi", giden.some((g) => g.metod === "sendMessage" && g.govde.text.includes("Workers AI özeti")));
+geminiZamanAsimi = false;
+// Kısa işler (menü) beklenir: Telegram'a dönmeden önce bitmiş olur
+giden.length = 0; bekleyenler.length = 0;
+await worker.fetch(new Request("https://bot.example/telegram", { method: "POST",
+  headers: { "X-Telegram-Bot-Api-Secret-Token": "S" }, body: JSON.stringify(mesaj(111, "/start")) }),
+  { ...env, TELEGRAM_BEKLEME_SN: "5" }, { waitUntil: (p) => bekleyenler.push(p) });
+kontrol("Kısa iş yanıttan önce bitti", giden.some((g) => g.metod === "sendMessage" && g.govde.text.includes("Hangi alana")));
 
 // 25) Pazartesi hazırlanan ayrıntılı özet yapay zekâ çağırmadan gelir
 const hazirPmid = hafta.alanlar.kolorektal.makaleler.map((m) => m.pmid)

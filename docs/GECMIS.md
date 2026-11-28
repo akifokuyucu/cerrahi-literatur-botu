@@ -29,3 +29,9 @@ Depodaki commit'lerden derlendi (en eskiden en yeniye). Hepsi 29 Eylül 2026. "H
 - Geri bildirim (👍/👎), Notion Okuma Arşivi, İçerik Havuzu köprüsü, soru sorma, kişisel puan.
 - Test: Türk dergisi tuşu olduğunda da geçsin.
 - Ayrıntılı özet: PICO alanları için net talimat. (Son commit: 4379ce9)
+
+## Gemini yoğunken bot sessiz kalıyordu (28 Kasım 2026)
+- Belirti: Gemini 503 "high demand" verdiğinde bot isteklere hiç yanıt vermiyordu; Telegram ~60 sn sonra bağlantıyı kesince iş ölüyordu.
+- `/telegram`: iş `ctx.waitUntil` ile arka planda sürer; Telegram en geç 20 sn içinde "ok" alır (kısa işler bitene kadar beklenir). Cloudflare `waitUntil` yanıttan sonra en çok ~30 sn çalıştığı için tam "hemen dön" yerine bu karma yol seçildi.
+- Yapay zekâ çağrılarına süre sınırı: Gemini 22 sn, Groq 15 sn, Workers AI 25 sn; toplam 40 sn. Zaman aşımı aynı modeli tekrar denemez.
+- Bir Gemini modeli 500/503 ya da zaman aşımı verirse kalan Gemini modelleri sona atılır, önce Groq (anahtar varsa) ve Workers AI denenir. 429'da (dakika kotası) aynı model bir kez daha denenir.

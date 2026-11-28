@@ -17,6 +17,7 @@
  * Bağlantı (Binding):
  *   ONBELLEK           KV alanı — ayrıntılı özetler, oylar, arşiv kayıtları
  *   AI                 Workers AI — Gemini yoğunken ücretsiz yedek (günde 10.000 neuron)
+ *   TELEGRAM_BEKLEME_SN (isteğe bağlı) Telegram'a "ok" dönmeden en çok kaç sn beklenir; varsayılan 20
  */
 
 const TG = (env, metod) => `https://api.telegram.org/bot${env.TELEGRAM_TOKEN}/${metod}`;
@@ -389,9 +390,30 @@ const DETAY_SEMASI = {
 const GEMINI_YEDEK = ["gemini-3.7-flash", "gemini-3.5-flash", "gemini-flash-lite-latest", "gemini-3.5-flash-lite"];
 const WORKERS_AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const YOGUN_BEKLEME = 3000;
+// Süre sınırları (ms). Telegram'a en geç TELEGRAM_BEKLEME içinde yanıt dönülür; iş arka planda
+// (waitUntil, Cloudflare'de yanıttan sonra en çok ~30 sn) sürer. Toplam yapay zekâ süresi buna sığar.
+const GEMINI_SURE = 22000;
+const GROQ_SURE = 15000;
+const WORKERS_AI_SURE = 25000;
+const YZ_TOPLAM_SURE = 40000;
 
+// tekrar: aynı model bir kez daha denenebilir (429 dakika kotası)
+// yogun: sağlayıcı genel olarak yoğun/yanıtsız (500/503, zaman aşımı) → aynı firmanın diğer modellerini bekleme
 class YzHatasi extends Error {
-  constructor(mesaj, tekrar = false) { super(mesaj); this.tekrar = tekrar; }
+  constructor(mesaj, tekrar = false, yogun = false) { super(mesaj); this.tekrar = tekrar; this.yogun = yogun; }
+}
+
+const zamanAsimiMi = (e) => e?.name === "TimeoutError" || e?.name === "AbortError";
+
+// fetch'i süre sınırıyla çağırır; zaman aşımını YzHatasi'na çevirir (sıradakine geçilir, aynı model tekrar denenmez)
+async function sureliFetch(ad, url, opt, sure) {
+  try {
+    const r = await fetch(url, { ...opt, signal: AbortSignal.timeout(sure) });
+    return { r, metin: await r.text() };
+  } catch (e) {
+    if (zamanAsimiMi(e)) throw new YzHatasi(`${ad}: ${Math.round(sure / 1000)} sn içinde yanıt yok`, false, true);
+    throw new YzHatasi(`${ad}: ${e.message}`, false, true);
+  }
 }
 
 // Gemini şeması (type: "OBJECT") → standart JSON Schema (type: "object")
@@ -414,18 +436,20 @@ const semaUyuyor = (v, sema) => v && typeof v === "object" && !Array.isArray(v) 
   (sema.required || []).every((k) => k in v);
 
 const geminiSaglayici = (env, model) => ({
-  ad: model, azami: Infinity,
-  async cagir(metin, sema) {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-      method: "POST",
-      headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
-      body: JSON.stringify({
-        contents: [{ role: "user", parts: [{ text: metin }] }],
-        generationConfig: { temperature: 0.2, responseMimeType: "application/json", responseSchema: sema },
-      }),
-    });
-    if (!r.ok) throw new YzHatasi(`${model} ${r.status}: ${(await r.text()).slice(0, 200)}`, [429, 500, 503].includes(r.status));
-    const j = await r.json();
+  ad: model, azami: Infinity, google: true,
+  async cagir(metin, sema, kalan = GEMINI_SURE) {
+    const { r, metin: govde } = await sureliFetch(model,
+      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        method: "POST",
+        headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
+        body: JSON.stringify({
+          contents: [{ role: "user", parts: [{ text: metin }] }],
+          generationConfig: { temperature: 0.2, responseMimeType: "application/json", responseSchema: sema },
+        }),
+      }, Math.min(GEMINI_SURE, kalan));
+    if (!r.ok) throw new YzHatasi(`${model} ${r.status}: ${govde.slice(0, 200)}`,
+      r.status === 429, [500, 502, 503, 504].includes(r.status));
+    const j = JSON.parse(govde);
     return jsonCoz(j.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("") || "");
   },
 });
@@ -434,8 +458,8 @@ const groqSaglayici = (env) => {
   const model = env.GROQ_MODEL || "openai/gpt-oss-120b";
   return {
     ad: `groq/${model}`, azami: 20000, // ücretsiz plan: dakikada 8 bin token
-    async cagir(metin, sema) {
-      const r = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+    async cagir(metin, sema, kalan = GROQ_SURE) {
+      const { r, metin: govde } = await sureliFetch("groq", "https://api.groq.com/openai/v1/chat/completions", {
         method: "POST",
         headers: { "content-type": "application/json", authorization: `Bearer ${env.GROQ_API_KEY}` },
         body: JSON.stringify({
@@ -444,21 +468,26 @@ const groqSaglayici = (env) => {
             "\n\nYanıtı YALNIZCA şu JSON şemasına uyan tek bir JSON nesnesi olarak ver:\n" +
             JSON.stringify(jsonSemasi(sema)) }],
         }),
-      });
-      if (!r.ok) throw new YzHatasi(`groq ${r.status}: ${(await r.text()).slice(0, 200)}`);
-      return jsonCoz((await r.json()).choices?.[0]?.message?.content || "");
+      }, Math.min(GROQ_SURE, kalan));
+      if (!r.ok) throw new YzHatasi(`groq ${r.status}: ${govde.slice(0, 200)}`);
+      return jsonCoz(JSON.parse(govde).choices?.[0]?.message?.content || "");
     },
   };
 };
 
 const workersAiSaglayici = (env) => ({
   ad: `workers-ai/${WORKERS_AI_MODEL.split("/").pop()}`, azami: 80000, // ~24k token bağlam
-  async cagir(metin, sema) {
-    const r = await env.AI.run(WORKERS_AI_MODEL, {
+  async cagir(metin, sema, kalan = WORKERS_AI_SURE) {
+    // env.AI.run süre sınırı almıyor: zaman aşımı sinyaliyle yarıştırılır
+    const sure = Math.min(WORKERS_AI_SURE, kalan);
+    const sinyal = AbortSignal.timeout(sure);
+    const zaman = new Promise((_, red) => sinyal.addEventListener("abort", () =>
+      red(new YzHatasi(`workers-ai: ${Math.round(sure / 1000)} sn içinde yanıt yok`, false, true)), { once: true }));
+    const r = await Promise.race([env.AI.run(WORKERS_AI_MODEL, {
       messages: [{ role: "user", content: metin }],
       response_format: { type: "json_schema", json_schema: jsonSemasi(sema) },
       max_tokens: 2500, temperature: 0.2,
-    });
+    }), zaman]);
     return typeof r.response === "string" ? jsonCoz(r.response) : r.response;
   },
 });
@@ -477,19 +506,31 @@ function saglayicilar(env) {
 }
 
 // {veri, model} döndürür
+// Bir Gemini modeli yoğun (500/503) ya da yanıtsızsa (zaman aşımı) Google genel olarak yoğun
+// sayılır: kalan Gemini modelleri sıranın sonuna atılır, önce Google dışı yedekler (Groq, Workers AI)
+// denenir. Toplam süre YZ_TOPLAM_SURE'yi geçmez; süre dolunca kalanlar denenmez.
 async function yz(env, metin, sema) {
+  const bitis = Date.now() + YZ_TOPLAM_SURE;
   let sonHata = "";
-  for (const s of saglayicilar(env)) {
-    if (metin.length > s.azami) continue; // ücretsiz sınırı aşan metin gönderilmez
+  let googleYogun = false;
+  let kuyruk = saglayicilar(env).filter((s) => metin.length <= s.azami); // ücretsiz sınırı aşan metin gönderilmez
+  while (kuyruk.length) {
+    const s = kuyruk.shift();
     for (let deneme = 0; deneme < 2; deneme++) {
+      const kalan = bitis - Date.now();
+      if (kalan < 2000) { sonHata ||= "süre doldu"; kuyruk = []; break; }
       try {
-        const veri = await s.cagir(metin, sema);
+        const veri = await s.cagir(metin, sema, kalan);
         if (!semaUyuyor(veri, sema)) throw new YzHatasi(`${s.ad}: yanıt şemaya uymuyor`);
         return { veri, model: s.ad };
       } catch (e) {
         sonHata = e.message.slice(0, 120);
         console.log("Yapay zekâ hatası", s.ad, e.message.slice(0, 300));
-        if (!e.tekrar || deneme === 1) break; // sıradaki sağlayıcı
+        if (e.yogun && s.google && !googleYogun) {
+          googleYogun = true;
+          kuyruk = [...kuyruk.filter((x) => !x.google), ...kuyruk.filter((x) => x.google)];
+        }
+        if (!e.tekrar || deneme === 1 || bitis - Date.now() < YOGUN_BEKLEME + 5000) break; // sıradaki sağlayıcı
         await new Promise((ok) => setTimeout(ok, YOGUN_BEKLEME));
       }
     }
@@ -1226,10 +1267,16 @@ export default {
       if (!gizliEsit(request.headers.get("X-Telegram-Bot-Api-Secret-Token"), env.WEBHOOK_SECRET))
         return new Response("Yetkisiz", { status: 403 });
       const u = await request.json();
-      try {
-        await guncellemeIsle(env, u);
-      } catch (e) {
-        console.log("hata", e.stack || e);
+      const is = guncellemeIsle(env, u).catch((e) => console.log("hata", e.stack || e));
+      if (!ctx?.waitUntil) { await is; return new Response("ok"); }
+      // İş arka planda sürer. Kısa işler (menü, liste) bitene kadar beklenir; uzun süren yapay zekâ
+      // işinde Telegram en geç TELEGRAM_BEKLEME_SN (varsayılan 20) sonra "ok" alır, böylece Telegram
+      // bağlantıyı kesip işi öldürmez ve aynı güncellemeyi yeniden göndermez.
+      ctx.waitUntil(is);
+      const bekleme = Number(env.TELEGRAM_BEKLEME_SN ?? 20) * 1000;
+      if (bekleme > 0) {
+        const sinyal = AbortSignal.timeout(bekleme);
+        await Promise.race([is, new Promise((ok) => sinyal.addEventListener("abort", ok, { once: true }))]);
       }
       return new Response("ok");
     }
