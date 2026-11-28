@@ -396,6 +396,19 @@ const GEMINI_SURE = 22000;
 const GROQ_SURE = 15000;
 const WORKERS_AI_SURE = 25000;
 const YZ_TOPLAM_SURE = 40000;
+// Bütün iş isteğin başından en çok IS_TOPLAM_SURE sürer (Telegram'a dönüşe kadar ≤25 sn + waitUntil ~30 sn).
+// Bitiş zamanı env.IS_BITIS olarak taşınır; yapay zekâ zinciri ondan KAYIT_PAYI önce durur (KV + mesaj için).
+const IS_TOPLAM_SURE = 44000;
+const WAITUNTIL_PAYI = 30000;
+const KAYIT_PAYI = 3000;
+const KAYNAK_SURE = 5000; // PubMed / EuropePMC / NCBI tam metin
+
+function telegramBekleme(env) {
+  const v = env.TELEGRAM_BEKLEME_SN;
+  const n = Number(v);
+  if (v == null || v === "" || !Number.isFinite(n)) return 20000;
+  return Math.min(25, Math.max(0, n)) * 1000;
+}
 
 // tekrar: aynı model bir kez daha denenebilir (429 dakika kotası)
 // yogun: sağlayıcı genel olarak yoğun/yanıtsız (500/503, zaman aşımı) → aynı firmanın diğer modellerini bekleme
@@ -510,7 +523,7 @@ function saglayicilar(env) {
 // sayılır: kalan Gemini modelleri sıranın sonuna atılır, önce Google dışı yedekler (Groq, Workers AI)
 // denenir. Toplam süre YZ_TOPLAM_SURE'yi geçmez; süre dolunca kalanlar denenmez.
 async function yz(env, metin, sema) {
-  const bitis = Date.now() + YZ_TOPLAM_SURE;
+  const bitis = Math.min(Date.now() + YZ_TOPLAM_SURE, (env.IS_BITIS ?? Infinity) - KAYIT_PAYI);
   let sonHata = "";
   let googleYogun = false;
   let kuyruk = saglayicilar(env).filter((s) => metin.length <= s.azami); // ücretsiz sınırı aşan metin gönderilmez
@@ -623,7 +636,7 @@ async function tamMetin(pmc) {
   ];
   for (const url of kaynaklar) {
     try {
-      const r = await fetch(url);
+      const r = await fetch(url, { signal: AbortSignal.timeout(KAYNAK_SURE) });
       if (!r.ok) continue;
       const metin = jatsMetne(await r.text());
       if (metin.length > 2000) return metin.slice(0, 60000);
@@ -637,7 +650,8 @@ async function tamMetin(pmc) {
 async function pubmeddenGetir(pmid) {
   // hafta.json'da olmayan (eski haftadan kalma) makaleler için
   const r = await fetch(
-    `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=${pmid}&retmode=xml&tool=cerrahi-literatur-botu`);
+    `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=${pmid}&retmode=xml&tool=cerrahi-literatur-botu`,
+    { signal: AbortSignal.timeout(KAYNAK_SURE) });
   const x = await r.text();
   const al = (re) => (x.match(re) || [, ""])[1].replace(/<[^>]+>/g, "").trim();
   const ozet = [...x.matchAll(/<AbstractText([^>]*)>([\s\S]*?)<\/AbstractText>/g)]
@@ -710,8 +724,9 @@ async function makaleGetir(env, pmid) {
   return m;
 }
 
-// Ayrıntılı özet: {m, d, tam, model} — KV'de 120 gün saklanır
-async function detayHazirla(env, pmid, sohbet) {
+// Ayrıntılı özet: {m, d, tam, model} — KV'de 120 gün saklanır.
+// yzIzni false ise (soru-cevap) özet yoksa yapay zekâ çağrılmaz: tek istekte iki yapay zekâ çağrısı süreye sığmaz.
+async function detayHazirla(env, pmid, sohbet, yzIzni = true) {
   const kayitli = await kvJson(env, `detay:${pmid}`);
   if (kayitli) return kayitli;
   // Pazartesi hazırlandıysa yapay zekâ çağrılmaz; KV'ye de yazılır ki liste
@@ -722,6 +737,7 @@ async function detayHazirla(env, pmid, sohbet) {
     await kvYaz(env, `detay:${pmid}`, kayit);
     return kayit;
   }
+  if (!yzIzni) throw new Error("bu makalenin ayrıntılı özeti henüz hazır değil. Önce 📄 tuşuyla ayrıntılı özeti aç, sonra soruyu yeniden yaz.");
   if (env.ONBELLEK) {
     if (await env.ONBELLEK.get(`kilit:${pmid}`)) return null; // aynı istek zaten işleniyor
     await env.ONBELLEK.put(`kilit:${pmid}`, "1", { expirationTtl: 120 });
@@ -1049,7 +1065,7 @@ async function soruBaslat(env, sohbet, pmid) {
 
 async function soruCevapla(env, sohbet, pmid, soru) {
   await tg(env, "sendChatAction", { chat_id: sohbet, action: "typing" });
-  const k = await detayHazirla(env, pmid, null);
+  const k = await detayHazirla(env, pmid, null, false);
   if (!k) return;
   let metin = env.ONBELLEK ? await env.ONBELLEK.get(`metin:${pmid}`) : "";
   if (!metin && k.tam) metin = await tamMetin(k.m.pmc);
@@ -1201,7 +1217,7 @@ function gizliEsit(a, b) {
   return fark === 0;
 }
 
-export { sayiDenetimi, esc, veriOnbellegi }; // test için
+export { sayiDenetimi, esc, veriOnbellegi, telegramBekleme }; // test için
 
 export default {
   async fetch(request, env, ctx) {
@@ -1267,13 +1283,31 @@ export default {
       if (!gizliEsit(request.headers.get("X-Telegram-Bot-Api-Secret-Token"), env.WEBHOOK_SECRET))
         return new Response("Yetkisiz", { status: 403 });
       const u = await request.json();
-      const is = guncellemeIsle(env, u).catch((e) => console.log("hata", e.stack || e));
+      // Süre bütçesi isteğin başından sayılır (bkz. IS_TOPLAM_SURE)
+      const bekleme = telegramBekleme(env);
+      const bitis = Date.now() + (ctx?.waitUntil
+        ? Math.min(IS_TOPLAM_SURE, bekleme + WAITUNTIL_PAYI - 6000) : IS_TOPLAM_SURE);
+      const isEnv = Object.assign(Object.create(env), { IS_BITIS: bitis });
+      let bitti = false;
+      const is = guncellemeIsle(isEnv, u).catch((e) => console.log("hata", e.stack || e))
+        .finally(() => { bitti = true; });
       if (!ctx?.waitUntil) { await is; return new Response("ok"); }
+      // Bekçi: iş süreyi aşıp kesilmek üzereyse kullanıcı sessiz kalmasın
+      const kimden = (u.message?.from || u.callback_query?.from)?.id;
+      const sohbet = u.message?.chat?.id ?? u.callback_query?.message?.chat?.id;
+      const bekci = new Promise((ok) => AbortSignal.timeout(Math.max(0, bitis - Date.now() + 2000))
+        .addEventListener("abort", ok, { once: true }))
+        .then(async () => {
+          if (bitti || !sohbet || !env.IZINLI_KULLANICI || String(kimden) !== String(env.IZINLI_KULLANICI)) return;
+          const pmid = (u.callback_query?.data || "").match(/^d:(.+)$/)?.[1];
+          if (pmid && env.ONBELLEK) await env.ONBELLEK.delete(`kilit:${pmid}`);
+          await tg(env, "sendMessage", { chat_id: sohbet,
+            text: "⚠️ Yapay zekâ şu an yanıt vermiyor (süre doldu). Birkaç dakika sonra tekrar dene." });
+        }).catch((e) => console.log("bekçi hatası", e.message));
       // İş arka planda sürer. Kısa işler (menü, liste) bitene kadar beklenir; uzun süren yapay zekâ
-      // işinde Telegram en geç TELEGRAM_BEKLEME_SN (varsayılan 20) sonra "ok" alır, böylece Telegram
+      // işinde Telegram en geç TELEGRAM_BEKLEME_SN (0–25, varsayılan 20) sonra "ok" alır, böylece Telegram
       // bağlantıyı kesip işi öldürmez ve aynı güncellemeyi yeniden göndermez.
-      ctx.waitUntil(is);
-      const bekleme = Number(env.TELEGRAM_BEKLEME_SN ?? 20) * 1000;
+      ctx.waitUntil(Promise.race([is, bekci]));
       if (bekleme > 0) {
         const sinyal = AbortSignal.timeout(bekleme);
         await Promise.race([is, new Promise((ok) => sinyal.addEventListener("abort", ok, { once: true }))]);

@@ -1,7 +1,7 @@
 // Worker'ı sahte Telegram/Gemini/GitHub ile uçtan uca dener.
 // hafta_ornek.json: 29 Eylül 2026 listesinin sabit kopyası (cikti/hafta.json her hafta değişir)
 import fs from "node:fs";
-import worker, { sayiDenetimi, esc, veriOnbellegi } from "../src/index.js";
+import worker, { sayiDenetimi, esc, veriOnbellegi, telegramBekleme } from "../src/index.js";
 
 const hafta = JSON.parse(fs.readFileSync(new URL("./hafta_ornek.json", import.meta.url)));
 const gundem = JSON.parse(fs.readFileSync(new URL("./gundem_ornek.json", import.meta.url)));
@@ -15,6 +15,14 @@ const dunya = JSON.parse(fs.readFileSync(new URL("./dunya_ornek.json", import.me
 let geminiYogun = false; // tüm Gemini modelleri 503 versin
 let geminiZamanAsimi = false; // tüm Gemini çağrıları zaman aşımına uğrasın
 let detayDosyasi = null; // pazartesi hazırlanan detay.json (null: henüz yok)
+// Sahte saat: zaman aşımları gerçekten beklenmeden saat ileri alınır (en kötü durum senaryosu)
+let saatKaydi = 0;
+const gercekNow = Date.now; Date.now = () => gercekNow() + saatKaydi;
+let sonSure = 0; // kodun en son istediği süre sınırı (ms)
+const gercekTimeout = AbortSignal.timeout.bind(AbortSignal);
+AbortSignal.timeout = (ms) => { sonSure = ms; return gercekTimeout(ms); };
+let yavasKaynak = false; // EuropePMC/NCBI yanıtsız, Gemini zaman aşımı saati ilerletir
+const zamanAsimiHatasi = () => new DOMException("The operation was aborted due to timeout", "TimeoutError");
 globalThis.fetch = async (url, opt = {}) => {
   url = String(url);
   const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json" } });
@@ -27,12 +35,18 @@ globalThis.fetch = async (url, opt = {}) => {
   if (url.includes("raw.githubusercontent")) return json(hafta);
   if (url.includes("api.telegram.org")) {
     const metod = url.split("/").pop();
-    giden.push({ metod, govde: JSON.parse(opt.body) });
+    giden.push({ metod, govde: JSON.parse(opt.body), t: Date.now() });
     return json({ ok: true, result: {} });
   }
+  if (yavasKaynak && (url.includes("europepmc") || url.includes("eutils.ncbi"))) {
+    giden.push({ metod: "KAYNAK_YAVAS", sinyal: opt.signal instanceof AbortSignal, sure: sonSure });
+    saatKaydi += sonSure;
+    throw zamanAsimiHatasi();
+  }
   if (url.includes("generativelanguage") && geminiZamanAsimi) {
-    giden.push({ metod: "GEMINI_ZAMAN_ASIMI", sinyal: opt.signal instanceof AbortSignal });
-    throw new DOMException("The operation was aborted due to timeout", "TimeoutError");
+    giden.push({ metod: "GEMINI_ZAMAN_ASIMI", sinyal: opt.signal instanceof AbortSignal, sure: sonSure });
+    if (yavasKaynak) saatKaydi += sonSure;
+    throw zamanAsimiHatasi();
   }
   if (url.includes("generativelanguage") && geminiYogun) {
     giden.push({ metod: "GEMINI_503", model: url.split("/models/")[1].split(":")[0] });
@@ -267,6 +281,39 @@ await worker.fetch(new Request("https://bot.example/telegram", { method: "POST",
   headers: { "X-Telegram-Bot-Api-Secret-Token": "S" }, body: JSON.stringify(mesaj(111, "/start")) }),
   { ...env, TELEGRAM_BEKLEME_SN: "5" }, { waitUntil: (p) => bekleyenler.push(p) });
 kontrol("Kısa iş yanıttan önce bitti", giden.some((g) => g.metod === "sendMessage" && g.govde.text.includes("Hangi alana")));
+// TELEGRAM_BEKLEME_SN 0–25 aralığına sıkıştırılır; sayı değilse 20
+kontrol("TELEGRAM_BEKLEME_SN sınırları", telegramBekleme({}) === 20000 && telegramBekleme({ TELEGRAM_BEKLEME_SN: "abc" }) === 20000 &&
+  telegramBekleme({ TELEGRAM_BEKLEME_SN: "99" }) === 25000 && telegramBekleme({ TELEGRAM_BEKLEME_SN: "-3" }) === 0 &&
+  telegramBekleme({ TELEGRAM_BEKLEME_SN: "7" }) === 7000);
+
+// 24c) En kötü durum: tam metin kaynakları yanıtsız + Gemini zaman aşımı + Workers AI yanıtsız.
+// Süre isteğin başından sayılır; kullanıcı ~50 sn içinde (Telegram 20 sn + waitUntil 30 sn) mesaj alır.
+const eskiDetay = kv.get("detay:42778806");
+kv.delete("detay:42778806"); kv.delete("kilit:42778806");
+yavasKaynak = true; geminiZamanAsimi = true; saatKaydi = 0; bekleyenler.length = 0;
+const enKotuEnv = { ...env, GROQ_API_KEY: "", AI: { run: async () => { saatKaydi += sonSure; throw zamanAsimiHatasi(); } } };
+const t0 = Date.now();
+giden.length = 0;
+await worker.fetch(new Request("https://bot.example/telegram", { method: "POST",
+  headers: { "X-Telegram-Bot-Api-Secret-Token": "S" }, body: JSON.stringify(tik(111, "d:42778806")) }),
+  enKotuEnv, { waitUntil: (p) => bekleyenler.push(p) });
+await Promise.all(bekleyenler);
+const kaynakIstekleri = giden.filter((g) => g.metod === "KAYNAK_YAVAS");
+kontrol("Tam metin kaynakları süre sınırıyla (≤5 sn) istendi", kaynakIstekleri.length === 2 && kaynakIstekleri.every((g) => g.sinyal && g.sure <= 5000));
+const hataMesaji = giden.find((g) => g.metod === "sendMessage" && g.govde.text.includes("yanıt vermiyor"));
+kontrol("En kötü durumda kullanıcıya 'yanıt vermiyor' mesajı gitti", !!hataMesaji);
+kontrol("Mesaj isteğin başından ≤50 sn içinde gitti", hataMesaji && hataMesaji.t - t0 <= 50000);
+console.log(`   (sahte saatle mesaj ${hataMesaji ? Math.round((hataMesaji.t - t0) / 1000) : "?"} sn'de gitti)`);
+kontrol("En kötü durumda tek Gemini denemesi", giden.filter((g) => g.metod === "GEMINI_ZAMAN_ASIMI").length === 1);
+kontrol("Kilit kaldırıldı (yeniden denenebilir)", !kv.has("kilit:42778806"));
+yavasKaynak = false; geminiZamanAsimi = false; saatKaydi = 0;
+// Soru-cevap: ayrıntılı özet yoksa yapay zekâ ikinci kez çağrılmaz, kullanıcı yönlendirilir
+await gonder(tik(111, "s:42778806"));
+giden.length = 0; await gonder(mesaj(111, "Hasta sayısı?"));
+kontrol("Özet yokken soru yapay zekâsız yönlendirildi", !giden.some((g) => g.metod.startsWith("GEMINI") || g.metod === "GROQ") &&
+  giden.some((g) => g.metod === "sendMessage" && g.govde.text.includes("Önce 📄")));
+kv.delete("soru:111");
+if (eskiDetay) kv.set("detay:42778806", eskiDetay);
 
 // 25) Pazartesi hazırlanan ayrıntılı özet yapay zekâ çağırmadan gelir
 const hazirPmid = hafta.alanlar.kolorektal.makaleler.map((m) => m.pmid)
