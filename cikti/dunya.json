@@ -1,74 +1,74 @@
 {
- "hafta": "28 Kasım – 5 Aralık 2026",
- "hazirlanma": "2026-12-05",
- "model": "gemini-3.6-flash",
+ "hafta": "5–12 Aralık 2026",
+ "hazirlanma": "2026-12-12",
+ "model": "gemini-flash-latest",
  "bolumler": {
   "saglik_politikasi": {
    "ad": "🏛️ Sağlık politikası",
    "ogeler": [
     {
-     "id": "de3186a248",
-     "kaynak": "Al Jazeera",
-     "baslik": "Nearly 30 million Americans are without health insurance in 2026: CDC",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQemdHbmh6MHY2NDdzYTRnRTFFcjRJdnQzcnV0TEp1NHVVVmJUVGZjTzVQT0taMTBGekVGcnVid3hhanZLUUN6SHdxUDQ1V3BONmJnbGRTYnRqWDkxeTk3ZXd0eHhTY3dsdG8xVjBjalpYWXJfYlpZTThNVDh2YWNZWU1iNTM3MjRpNE1ibjdnMWt4VDhmQVF5SW9VQmRicmxaWkstQXI2bmQwZlN6eWfSAbMBQVVfeXFMTW5odjU2ZmlrMlVoMS1sR3d2RW9ubmZiRWdnUm5fSkstR1Z0bUNCMVc2U3RjTTVQZmhuYVd5QTJtdklzbHBSVllibzlvLUc5NGVjUHB2cTlhNEhMV3VDYUFfdmZSMlkwRFNPV1pZT2dwWGg5amVtWUluR0ZfYVQwUzE1UjgtODA1SVNnOFlNZGZGVllSdE1pclNtTVY5SktpREphUVlCaEEyZlZGTHo3dk92WDg?oc=5",
-     "tarih": "2026-12-04",
-     "baslik_tr": "CDC: ABD'de Yaklaşık 30 Milyon Kişi Sağlık Sigortasından Yoksun",
-     "ozet": "CDC verilerine göre 2026 yılında yaklaşık 30 milyon Amerikalının sağlık sigortası bulunmuyor.",
+     "id": "773ffdc322",
+     "kaynak": "BBC Sağlık",
+     "baslik": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+     "tarih": "2026-12-12",
+     "baslik_tr": "NHS Ameliyat Öncesi Su İçme Kısıtlamasını Kaldırdı",
+     "ozet": "İngiltere Ulusal Sağlık Servisi (NHS), cerrahi öncesi iki saat sıvı kesme kuralını güncelleyerek hastaların ameliyata kadar su yudumlamasına izin veren yeni kılavuz yayınladı.",
      "onem": 3,
-     "bolge": "ABD"
+     "bolge": "Avrupa"
     },
     {
-     "id": "0789f60f57",
+     "id": "e03fa90878",
      "kaynak": "STAT News",
-     "baslik": "New NIH proposal would get research in public much earlier",
-     "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
-     "tarih": "2026-12-04",
-     "baslik_tr": "NIH Araştırma Sonuçlarının Ücretsiz Baskı Öncesi Sunucularda Paylaşılmasını İstiyor",
-     "ozet": "NIH Direktörü Jay Bhattacharya, hibe alan araştırmacıların bulgularını ücretsiz baskı öncesi (pre-print) sunucularında herkese açık olarak paylaşmalarını zorunlu kılacak bir politika önerdi.",
+     "baslik": "CMS delays consequential rule on trans youth care",
+     "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+     "tarih": "2026-12-11",
+     "baslik_tr": "CMS Reşit Olmayanlara Yönelik Cinsiyet Uyum Tedavisi Düzenlemesini Erteledi",
+     "ozet": "CMS, hastanelerin reşit olmayanlara yönelik bazı cinsiyet uyum tedavisi prosedürlerini sonlandırmasını gerektiren kuralı 31 Aralık 2027'ye erteledi.",
      "onem": 3,
      "bolge": "ABD"
     },
     {
-     "id": "9e9c8f663e",
-     "kaynak": "MedPage Today",
-     "baslik": "Global Dengue Burden Has Increased Sharply Since 1990",
-     "url": "https://www.medpagetoday.com/infectiousdisease/generalinfectiousdisease/124142",
-     "tarih": "2026-12-04",
-     "baslik_tr": "Küresel Dang Humması Yükü 1990'dan Bu Yana Ciddi Şekilde Arttı",
-     "ozet": "Retrospektif bir modelleme çalışması, en yaygın arbovirüs olan dang humması küresel yükünün belirgin şekilde arttığını ve semptomatik enfeksiyonların yüzde 1.209,6 yükseldiğini gösterdi.",
+     "id": "d0c2527fcf",
+     "kaynak": "Medical Device and Diagnostic industry",
+     "baslik": "EU Council Backs Simpler Medical Device Rules, Keeps Safety",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLV80VU9qeC01WTM0MllPYzlwOUhwX3pRbXA4emo4VDlwaGNjUFVielFtT3lVX0kwLXc2X2lncTFra3RBdmtrTnFWSWloQWN0UEZlUW9wTHk0WmRGVGZydXhrZmc3RFJLblBMMlBUZWdodmd0Uk54bG1fdFhpOTFjRnBVazhlN3JMWnZVVVpJanhKbjU5Rnc?oc=5",
+     "tarih": "2026-12-10",
+     "baslik_tr": "AB Konseyi Tıbbi Cihaz Mevzuatının Sadeleştirilmesini Destekledi",
+     "ozet": "Avrupa Birliği Konseyi, hasta güvenliğini koruyarak tıbbi cihaz kurallarını daha yalın hale getirmeyi hedefleyen düzenlemeyi desteklediğini açıkladı.",
      "onem": 3,
-     "bolge": "Küresel"
+     "bolge": "Avrupa"
     },
     {
-     "id": "304a5f6a9c",
-     "kaynak": "NPR Sağlık",
-     "baslik": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-     "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-     "tarih": "2026-12-05",
-     "baslik_tr": "ABD'de Şehirler Medicaid Kesintilerine Karşı Acil Durum Protokollerine Başvuruyor",
-     "ozet": "ABD'deki bazı şehirler, yaklaşan sert Medicaid kesintilerini yönetmek için acil durum protokollerini devreye soktu; Boston'da 40 bin kişinin sağlık güvencesi risk altında.",
+     "id": "a11373541c",
+     "kaynak": "STAT News",
+     "baslik": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+     "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+     "tarih": "2026-12-12",
+     "baslik_tr": "ABD Kongresi Hekim Ödemelerini Üç Ay Uzatan Geçici Tasarıyı Onayladı",
+     "ozet": "ABD Senatosu, kapsamlı sağlık paketini dışarıda bırakarak süresi dolan Medicare programlarını ve doktor ödemelerini üç ay uzatan geçici bütçeyi geçirdi.",
      "onem": 2,
      "bolge": "ABD"
     },
     {
-     "id": "a489a57c37",
-     "kaynak": "STAT News",
-     "baslik": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-     "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
-     "tarih": "2026-12-04",
-     "baslik_tr": "ABD Yüksek Mahkemesi Okul Aşılarında Dini Muafiyet Talebini Reddetti",
-     "ozet": "ABD Yüksek Mahkemesi, Maine eyaletinde okul kaydı için zorunlu kılınan aşılardan dini inanç gerekçesiyle muaf tutulmak isteyen velilerin başvurusunu geri çevirdi.",
+     "id": "dc7f19cd2a",
+     "kaynak": "Bipartisan Policy Center",
+     "baslik": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcy02cHRqaWViY293aml2d3BlQnQyTG9BV0MtX2c0X1o2R0ZfbWN1T0dlTU9FMnJWbTZfYUlvUkpENndYdzRsV1ZveW1oTTJSWHdNQ3RHUjFmVWVOLU1vOFdGUmtMeUk3UjFqTVQtdVh0VTFYWUowZVZtNGFIbkhaWTdxUXFNSG51bVNhSk5NVldmOGVDR2JqNGxFZUFaeXdyUlVPQW00RENxbVdpYjFxcU5vek9xa0hQQ2c?oc=5",
+     "tarih": "2026-12-11",
+     "baslik_tr": "Klinik Yapay Zekâ Denetimi İçin Kongre ve FDA'e Politika Önerileri",
+     "ozet": "Bipartisan Policy Center, klinik yapay zekâ uygulamalarının regülasyonunun modernleştirilmesi amacıyla Kongre ve FDA için kılavuz öneriler yayımladı.",
      "onem": 2,
      "bolge": "ABD"
     },
     {
-     "id": "bc2268375e",
-     "kaynak": "MedPage Today",
-     "baslik": "Flu Surging Across the U.S., Fueled by Shopping and Holiday Gatherings",
-     "url": "https://www.medpagetoday.com/infectiousdisease/uritheflu/124154",
-     "tarih": "2026-12-04",
-     "baslik_tr": "ABD'de Grip Vakaları Hızla Artıyor: 30 Eyalette Yüksek Seviyede",
-     "ozet": "CDC verilerine göre grip sezonu tatil toplanmaları ve alışveriş nedeniyle tırmanışa geçti; 30 eyalette yüksek düzeyde viral aktivite bildirildi.",
+     "id": "223af057df",
+     "kaynak": "STAT News",
+     "baslik": "CDC measles death tally now matches what’s been reported by states",
+     "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+     "tarih": "2026-12-11",
+     "baslik_tr": "CDC Kızamık Bağlantılı Ölüm Kayıtlarını Eyalet Raporlarıyla Eşitledi",
+     "ozet": "CDC, uzmanlarca can kaybını eksik saydığı belirtilen tartışmalı politikasını bırakarak eyaletlerin bildirdiği tüm kızamık kaynaklı ölümleri tanıdı.",
      "onem": 2,
      "bolge": "ABD"
     }
@@ -78,71 +78,71 @@
    "ad": "🧬 Tıp teknolojisi & AI",
    "ogeler": [
     {
-     "id": "21fd9f03e0",
+     "id": "5ae9ba7f02",
      "kaynak": "STAT News",
-     "baslik": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
-     "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
-     "tarih": "2026-12-04",
-     "baslik_tr": "FDA Roche'un Gazyva İlacını En Yaygın Lupus Türü İçin Onayladı",
-     "ozet": "FDA, Roche'un geliştirdiği Gazyva adlı ilacın en sık görülen lupus türünün tedavisinde kullanımını onayladı.",
+     "baslik": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+     "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+     "tarih": "2026-12-12",
+     "baslik_tr": "Beam Therapeutics'in Orak Hücreli Anemi İçin CRISPR Tedavisinden Başarılı Sonuçlar",
+     "ozet": "Beam Therapeutics'in geliştirdiği tek seferlik CRISPR gen düzenleme tedavisi, kritik bir çalışmada orak hücre hastalarında şiddetli ağrı krizlerini tamamen ortadan kaldırdı.",
      "onem": 3,
      "bolge": "ABD"
     },
     {
-     "id": "e371f415cd",
-     "kaynak": "Inside Precision Medicine",
-     "baslik": "First AI Tool Predicting Breast Cancer Risk from 3D Mammogram Gets FDA Nod",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU9tdWdVRlJ1MWJzV1dFR0VFQmNSYUtUVnBvWE02SlZoaE11bEFwTnN6SGd0aFhZS29iSlMxeWNyY3E1dHFJdGZlNWpiakw5UzF0dGJZRUZPOHloaTRtdElXYUdIcy0xbVc4clVpdEN1a1BXdVVFdV9WLUhzTm95eDA5UERxMFhVY29zVTd6ajBNNTVuZjdQX3NPSkIzNFdJY014QkxwZlprS29mZ2lMbkdGQ1dwYW4xeXpUME9aanJ3ZmE3TW5jcXdjMA?oc=5",
-     "tarih": "2026-12-02",
-     "baslik_tr": "3B Mamografiden Meme Kanseri Riski Tahmin Eden İlk Yapay Zekâya FDA Onayı",
-     "ozet": "Üç boyutlu mamografi görüntülerini kullanarak meme kanseri riskini öngören ilk yapay zekâ aracı FDA onayı aldı.",
-     "onem": 3,
-     "bolge": "ABD",
-     "benzer": 3
-    },
-    {
-     "id": "0c8962c2da",
-     "kaynak": "STAT News",
-     "baslik": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
-     "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
-     "tarih": "2026-12-04",
-     "baslik_tr": "Hipermobil Ehlers-Danlos Sendromunun Yeni Sınıflandırması Hastaların Tepkisini Çekti",
-     "ozet": "Ehlers-Danlos sendromunun bir türü için hazırlanan yeni sınıflandırma, hastaların sağlık çalışanları tarafından göz ardı edilme ve ciddiye alınmama endişesini artırdı.",
-     "onem": 2,
-     "bolge": "Küresel"
-    },
-    {
-     "id": "6cb9cd564d",
+     "id": "3739e852bd",
      "kaynak": "MedPage Today",
-     "baslik": "Ultrasound Procedure for Prostate Cancer Passes Safety Test Versus Prostatectomy",
-     "url": "https://www.medpagetoday.com/meetingcoverage/rsna/124157",
-     "tarih": "2026-12-04",
-     "baslik_tr": "Prostat Kanserinde Ultrason Doku Ablasyonu Cerrahiden Daha Güvenli Bulundu",
-     "ozet": "Randomize çalışma sonuçlarına göre ultrason doku ablasyonu uygulanan prostat kanseri hastalarında üriner kontinans ve cinsel fonksiyon cerrahiye kıyasla yaklaşık iki kat daha fazla korundu.",
-     "onem": 2,
-     "bolge": "Küresel"
+     "baslik": "Orforglipron Picks Up Approval for Type 2 Diabetes",
+     "url": "https://www.medpagetoday.com/endocrinology/diabetes/124253",
+     "tarih": "2026-12-11",
+     "baslik_tr": "FDA, Tip 2 Diyabet İçin Oral GLP-1 İlacı Orforglipron'u Onayladı",
+     "ozet": "FDA, yetişkin tip 2 diyabet hastalarında kan şekeri kontrolünü sağlamak amacıyla günde tek doz oral kullanılan peptid dışı GLP-1 reseptör agonisti orforglipron'a (Foundayo) onay verdi.",
+     "onem": 3,
+     "bolge": "ABD"
     },
     {
-     "id": "f2d73cd515",
-     "kaynak": "STAT News",
-     "baslik": "STAT+: FDA approves first drug for CNS lymphoma",
-     "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
-     "tarih": "2026-12-04",
-     "baslik_tr": "FDA Primer Santral Sinir Sistemi Lenfoması İçin İlk İlacı Onayladı",
-     "ozet": "FDA, nadir ve agresif bir beyin kanseri olan primer santral sinir sistemi lenfomasının tedavisinde kullanılacak ilk ilaca onay verdi.",
+     "id": "53649b13e9",
+     "kaynak": "MedPage Today",
+     "baslik": "Study Backs Therapy Cessation in Advanced HER2-Positive Breast Cancer",
+     "url": "https://www.medpagetoday.com/meetingcoverage/sabcs/124247",
+     "tarih": "2026-12-11",
+     "baslik_tr": "HER2 Pozitif Meme Kanserinde Tedaviyi Kesme Yaklaşımı Desteklendi",
+     "ozet": "Metastatik HER2 pozitif meme kanserinde ilk basamak tedaviye yanıt veren kadınların yaklaşık %90'ı, tedaviyi kestikten bir yıl sonra nükssüz kaldı.",
+     "onem": 3,
+     "bolge": "ABD"
+    },
+    {
+     "id": "ee0742f427",
+     "kaynak": "MedPage Today",
+     "baslik": "Fatal Events in Lymphoma Trial Cloud Drug's Future",
+     "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124255",
+     "tarih": "2026-12-12",
+     "baslik_tr": "Lenfoma İlacı Zynlonta'nın Faz Çalışmasında Toksisite ve Ölüm Endişesi",
+     "ozet": "Diffüz büyük B hücreli lenfoma çalışmasında loncastuximab tesirine birincil hedefe ulaşsa da görülen toksisite ve ölüm vakaları ilacın geleceğini belirsizleştirdi.",
      "onem": 2,
      "bolge": "ABD"
     },
     {
-     "id": "f1de79056d",
+     "id": "4f5a0e1ce0",
      "kaynak": "MedPage Today",
-     "baslik": "CT Scans Up Lung Cancer Survival; Added AI Best for Mammograms; Sibling Cancer Risk",
-     "url": "https://www.medpagetoday.com/hematologyoncology/lungcancer/124153",
-     "tarih": "2026-12-04",
-     "baslik_tr": "Akciğer Kanseri Sonrası Beş Yıldan Uzun BT Taramaları Sağkalımı Artırıyor",
-     "ozet": "JAMA Oncology'de yayımlanan araştırmaya göre, beş yıldan uzun süre takip BT taramalarına devam eden akciğer kanseri hastaları daha uzun süre yaşıyor.",
+     "baslik": "Fixed-Length CLL Combos Go Head-to-Head in Frontline Trial",
+     "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124249",
+     "tarih": "2026-12-12",
+     "baslik_tr": "Kronik Lenfositik Lösemide Venetoklaks Rejimleri Karşılaştırıldı",
+     "ozet": "Faz 3 klinik çalışma, KLL hastalarında MRD kılavuzluğunda uygulanan venetoklaks içeren tedavi rejimlerinin ilk basamak sonuçlarını sundu.",
      "onem": 2,
-     "bolge": "Küresel"
+     "bolge": "ABD"
+    },
+    {
+     "id": "31c74951dd",
+     "kaynak": "MIT Technology Review",
+     "baslik": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+     "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+     "tarih": "2026-12-11",
+     "baslik_tr": "Tüp Bebek Tedavisinde Yapay Zekâ Kullanımı Yaygınlaşıyor",
+     "ozet": "Yapay zekâ tüp bebek süreçlerinde hızla yer bulurken, bebek sahibi olma başarısını gerçekten artırıp artırmadığı henüz netleşmedi.",
+     "onem": 2,
+     "bolge": "Küresel",
+     "benzer": 1
     }
    ]
   },
@@ -150,48 +150,41 @@
    "ad": "👥 Toplum & sosyoloji",
    "ogeler": [
     {
-     "id": "59533f13c7",
-     "kaynak": "China Daily",
-     "baslik": "China recruits retired doctors to boost grassroots healthcare",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pMzZSbjY3MmdTMFZiTGpJVUtCVGhWZFhfREVCTHhReklCN09zWlZ3N0NQdEtfVHRpcnJTaDRGRUxsVFRyWTUzdi1Ca3RQWnc4dDY3Rm1tTk5XdTZwWXhJZW5hOXJmT2x6VlhjMHdiVTFyYTNSald0Y2tIdERnZw?oc=5",
-     "tarih": "2026-12-03",
-     "baslik_tr": "Çin, Temel Sağlık Hizmetlerini Güçlendirmek İçin Emekli Doktorları Göreve Çağırıyor",
-     "ozet": "Çin, birinci basamak ve taban düzeydeki sağlık hizmetlerini desteklemek amacıyla emekli hekimleri yeniden istihdam ediyor.",
+     "id": "5a94c70379",
+     "kaynak": "Bioengineer.org",
+     "baslik": "China Saw 1.25 Million Excess Deaths in 2022–23, Study Estimates",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEVhRDg1OFMzcjV2LWJaM0c1Mkl3MzdjLW9Gd1ZzLVUzZVVBUTdpS0E0UXlHZ3JyeHNVQW1xQ3V0N0E2MFRPWVk4TDNFbzNHR1VNWWNoTG1fSUdrOHdxeHVhMTJ0ejFsaEE1Nnc0WHZCV3JxYVBxZy10QXJDYUMzaWZTcGN2YnRYSVhxNTlUN3NMZw?oc=5",
+     "tarih": "2026-12-12",
+     "baslik_tr": "Çin'de 2022-23 Döneminde 1,25 Milyon Fazladan Ölüm Tahmini",
+     "ozet": "Yapılan bir çalışma, Çin'de 2022-2023 yılları arasında yaklaşık 1,25 milyon fazladan ölüm gerçekleştiğini tahmin ediyor.",
      "onem": 2,
-     "bolge": "Çin"
+     "bolge": "Çin",
+     "sayi_uyarisi": [
+      "2023"
+     ]
     },
     {
-     "id": "2d9f9936c5",
-     "kaynak": "Morning Brew",
-     "baslik": "Report: US population could fall this year due to immigration crackdown",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1VsUk9iRTNBTTB2bi1xWUlKOE9mc2twZzdka1FTajR6N3FsZHpJdEhEanU0RmdfTWZvZWhsQS1weGQ1dHBQRjd5MnJrV2NVc0pwSjZpeklnQjAzanV4Qy1DYXlSZGtQVi0tN3dGd3hERmhUamlicXNpb0RnMjl4ZWxGTm1PLW8?oc=5",
-     "tarih": "2026-12-02",
-     "baslik_tr": "Göçmen Kısıtlamaları Nedeniyle ABD Nüfusu Bu Yıl Azalabilir",
-     "ozet": "Yayımlanan rapora göre, göçmenlere yönelik sıkı denetimler ve kısıtlamalar nedeniyle ABD nüfusu bu yıl düşüş gösterebilir.",
+     "id": "3a3f435d0c",
+     "kaynak": "Caixin Global",
+     "baslik": "Guangzhou Backs Eldercare Trusts as China’s Population Ages",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGo2ZnlRcUZfMHVEV0FlLW1GdF9pN2d1U080MFNKdGlZdHNkejFNSm42QzFWVVh5Z1BPM0M4OVptbWZlSk5HWnBfU2hSekpuWS12NllJbUptemk5ZUotMF9ZMGpTdEU1X0ZQckFzbjY1V29nYm14TlcxMloxdE1pcEZ1dTJWczc5Tm83MWVYNXNIa3hHMVlpUGNJVDMzQlVELXpFZm9wbHdaZDFvcXlHV3RhRQ?oc=5",
+     "tarih": "2026-12-10",
+     "baslik_tr": "Guangzhou Yaşlanan Nüfusa Yönelik Yaşlı Bakım Tröstlerini Destekliyor",
+     "ozet": "Çin'in Guangzhou kenti, hızla yaşlanan nüfusun bakım ve finansman ihtiyaçlarını karşılamak üzere yaşlı bakım tröstlerine destek sağlıyor.",
      "onem": 2,
-     "bolge": "ABD"
+     "bolge": "Çin",
+     "benzer": 1
     },
     {
-     "id": "59ca98bd9c",
-     "kaynak": "KFF Health News",
-     "baslik": "ICE Detention of Parents Threatens Health of Their Children With Disabilities",
-     "url": "https://kffhealthnews.org/mental-health/disabled-disabilities-children-health-impacts-immigrant-parents-detention-ice/",
-     "tarih": "2026-12-01",
-     "baslik_tr": "ICE Gözaltıları Engelli Çocukların Sağlığını Tehlikeye Atıyor",
-     "ozet": "Göçmenlik ve Gümrük Muhafaza dairesince ebeveynlerin gözaltına alınarak kronik sağlık sorunları olan engelli çocuklarından ayrılmasının kalıcı sağlık sorunlarına yol açabileceği belirtildi.",
+     "id": "e7f37ae221",
+     "kaynak": "chinadailyhk",
+     "baslik": "S. Korea's population projected to drop by nearly 30% by 2075",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pUklvNm15ZThjVXBCSjYydU1STDFha2lUV0laeDM5ZlpfX3JpbURsY2lMaHM3d3dDcWZtckViaXVYVWNBSm9iNjRNYVlDeDdDRmowMG4zbDA?oc=5",
+     "tarih": "2026-12-10",
+     "baslik_tr": "Güney Kore Nüfusunun 2075 Yılına Kadar Yaklaşık Yüzde 30 Azalması Bekleniyor",
+     "ozet": "Yayımlanan projeksiyonlara göre Güney Kore'nin nüfusunun 2075 yılına kadar yaklaşık yüzde 30 oranında düşeceği öngörülüyor.",
      "onem": 2,
-     "bolge": "ABD"
-    },
-    {
-     "id": "2432f58178",
-     "kaynak": "Sixth Tone",
-     "baslik": "China Issues AI Literacy Requirements for K-12 Students",
-     "url": "https://www.sixthtone.com/news/1019341/China Issues AI Literacy Requirements for K-12 Students",
-     "tarih": "",
-     "baslik_tr": "Çin, K-12 Öğrencileri İçin Yapay Zekâ Okuryazarlığı Standartları Getirdi",
-     "ozet": "Çin, pilot programların ardından ülke genelindeki K-12 düzeyindeki öğrenciler için yapay zekâ okuryazarlığı gereksinimlerini belirleyen ulusal çerçeveyi açıkladı.",
-     "onem": 2,
-     "bolge": "Çin"
+     "bolge": "Diğer"
     }
    ]
   },
@@ -199,104 +192,104 @@
    "ad": "🌐 Teknoloji & jeopolitik",
    "ogeler": [
     {
-     "id": "d325a6458d",
+     "id": "05024ae7b9",
      "kaynak": "SCMP Teknoloji",
-     "baslik": "DeepSeek may keep its most powerful AI models closed-source for safety",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
-     "tarih": "2026-12-04",
-     "baslik_tr": "DeepSeek Güçlü Yapay Zekâ Modellerini Açık Kaynak Yapmayabilir",
-     "ozet": "Çinli yapay zekâ girişimi DeepSeek, yayımladığı güvenlik politikasında sınır düzeydeki en güçlü modellerini açık kaynak dağıtımdan alıkoyabileceğini duyurdu.",
-     "onem": 3,
-     "bolge": "Çin"
-    },
-    {
-     "id": "35189cee73",
-     "kaynak": "SCMP Çin",
-     "baslik": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
-     "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
-     "tarih": "2026-12-04",
-     "baslik_tr": "TSMC ABD'ye 100 Milyar Dolarlık Ek Çip Yatırımı Yapacağını Açıkladı",
-     "ozet": "TSMC, ABD'de 100 milyar dolarlık ek çip yatırımı yapacağını duyurdu; ABD Başkanı Donald Trump ise Arizona'daki temel atma töreninde yapay zekâ yarışında lider olduklarını belirtti.",
-     "onem": 3,
-     "bolge": "ABD"
-    },
-    {
-     "id": "964730f4e7",
-     "kaynak": "SCMP Çin",
-     "baslik": "China’s Tianwen-2 probe collects first samples from near-Earth asteroid 2016 HO3",
-     "url": "https://www.scmp.com/news/china/science/article/3376984/chinas-tianwen-2-probe-collects-first-samples-near-earth-asteroid-2016-ho3",
-     "tarih": "2026-12-05",
-     "baslik_tr": "Çin'in Tianwen-2 Sondası 2016 HO3 Asteroitinden İlk Örnekleri Topladı",
-     "ozet": "Çin Ulusal Uzay İdaresi, Tianwen-2 uzay sondasının Dünya'nın bir yarı uydusu olan 2016 HO3 asteroitine iniş yaparak ilk örnekleri topladığını duyurdu.",
+     "baslik": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
+     "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+     "tarih": "2026-12-12",
+     "baslik_tr": "Huawei, Ascend Yapay Zekâ Çipi Sevkiyatında On Kat Artış Hedefliyor",
+     "ozet": "Huawei, ABD kısıtlamalarına rağmen 2026'da 1 milyonu aşan Ascend yapay zekâ çipi sevkiyatını beş yılda on katına çıkarmayı ve 1 trilyon yuan geliri aşmayı öngörüyor.",
      "onem": 2,
      "bolge": "Çin"
     },
     {
-     "id": "97fef7be21",
+     "id": "ce6a5c436c",
      "kaynak": "SCMP Teknoloji",
-     "baslik": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
-     "url": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
-     "tarih": "2026-12-05",
-     "baslik_tr": "AB'nin Dijital Batarya Pasaportu Kuralı Çinli Üreticileri Zorlayacak",
-     "ozet": "Avrupa Birliği'nin şubatta yürürlüğe koyacağı Dijital Batarya Pasaportu zorunluluğu, Çinli batarya üreticilerine ek maliyet ve veri güvenliği riskleri getiriyor.",
+     "baslik": "As global AI fears reach fever pitch, China races to recruit safety engineers",
+     "url": "https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers",
+     "tarih": "2026-12-12",
+     "baslik_tr": "Çinli Teknoloji Şirketleri Yapay Zekâ Güvenlik Mühendislerini İstihdam Ediyor",
+     "ozet": "ByteDance gibi şirketler, yapay zekâ sistemlerini daha güvenli kılmak amacıyla ABD'de yüksek maaş teklifleriyle güvenlik araştırmacısı arayışını hızlandırdı.",
      "onem": 2,
-     "bolge": "Avrupa"
+     "bolge": "Çin"
     },
     {
-     "id": "b84b2f2bf1",
-     "kaynak": "SCMP Teknoloji",
-     "baslik": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning",
-     "url": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning",
-     "tarih": "2026-12-05",
-     "baslik_tr": "Yapay Zekânın Şifreleme Tehdidi Kripto Varlıklarda 200 Milyar Dolarlık Kayba Yol Açtı",
-     "ozet": "NSA uyarısı ve yapay zekânın şifreleme sistemlerine tehdidi nedeniyle kripto şirketleri sistemlerini güncellerken piyasadan 200 milyar dolar silindi.",
+     "id": "9786d5a8db",
+     "kaynak": "SCMP Çin",
+     "baslik": "From deep space to the deep seas, how China is exploring new diplomatic frontiers",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377752/deep-space-deep-seas-how-china-exploring-new-diplomatic-frontiers",
+     "tarih": "2026-12-12",
+     "baslik_tr": "Çin Okyanus ve Uzay Araştırmalarıyla Diplomatik Etkisini Artırıyor",
+     "ozet": "Çin, araştırma gemileri ve uzay istasyonu aracılığıyla ortak ülkelere erişim sağlayarak derin denizlerden uzaya uzanan stratejik alanlarda nüfuzunu genişletiyor.",
+     "onem": 2,
+     "bolge": "Çin"
+    },
+    {
+     "id": "85cd401033",
+     "kaynak": "BBC Teknoloji",
+     "baslik": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+     "tarih": "2026-12-11",
+     "baslik_tr": "Altı Ülkenin Göçmenlik Sistemlerindeki Açık Milyonlarca Pasaport Verisini Sızdırdı",
+     "ozet": "Bir güvenlik araştırmacısı, altı ülkenin göçmenlik sistemindeki açıklar üzerinden milyonlarca pasaport ve vize kaydına erişilebildiğini ortaya koydu.",
      "onem": 2,
      "bolge": "Küresel"
     },
     {
-     "id": "ad1c1e1c2f",
-     "kaynak": "BBC Teknoloji",
-     "baslik": "The biggest revelations of Jensen Huang's week in Washington",
-     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-     "tarih": "2026-12-05",
-     "baslik_tr": "Nvidia CEO'su Jensen Huang Washington'da Kongre Üyelerinin Sorularını Yanıtladı",
-     "ozet": "Nvidia CEO'su Jensen Huang, Washington'da hem halka açık hem de basına kapalı oturumlarda Kongre üyelerince saatlerce sorgulandı.",
+     "id": "4510210686",
+     "kaynak": "SCMP Teknoloji",
+     "baslik": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+     "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+     "tarih": "2026-12-11",
+     "baslik_tr": "ABD'nin Açık Ağırlıklı Yapay Zekâ Modellerine Kimlik Doğrulama Planına Çin'den Tepki",
+     "ozet": "ABD'nin Çin kaynaklı açık ağırlıklı yapay zekâ modellerini indiren kullanıcılara gerçek isimle 'müşterini tanı' (KYC) doğrulaması getirme teklifi, Çinli yapay zekâ sektörü temsilcilerince tepkiyle karşılandı.",
      "onem": 2,
      "bolge": "ABD"
+    },
+    {
+     "id": "c9ace94498",
+     "kaynak": "SCMP Teknoloji",
+     "baslik": "OpenAI sets up first mainland China subsidiary, focused on hardware and supply chains",
+     "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+     "tarih": "2026-12-11",
+     "baslik_tr": "OpenAI Çin'de Tedarik Zinciri ve Donanım Odaklı İlk Şirketini Kurdu",
+     "ozet": "Hizmetleri Çin'de resmi olarak sunulmayan OpenAI, Şanghay'da donanım ve tedarik zinciri yönetimine odaklanan ilk yerel iştirakini faaliyete geçirdi.",
+     "onem": 2,
+     "bolge": "Çin"
     }
    ]
   }
  },
  "brifing": {
-  "giris": "Bu hafta küresel tıp ve teknoloji gündeminde dang humması vakalarındaki artış ile yapay zekâ destekli yeni tanı araçları öne çıktı. Ayrıca teknoloji sektöründe sınır düzeydeki yapay zekâ modellerinin açık kaynak paylaşımıyla ilgili yeni politikalar duyuruldu.",
+  "giris": "Bu hafta küresel sağlık gündeminde ameliyat öncesi hasta hazırlığı kılavuzları ile kronik hastalıklara yönelik yeni tedaviler öne çıktı. İngiltere'de cerrahi öncesi sıvı kısıtlaması esnetilirken, Amerika Birleşik Devletleri'nde tip 2 diyabet ve orak hücreli anemi alanında önemli klinik gelişmeler bildirildi.",
   "ana_basliklar": [
    {
-    "baslik": "Küresel Dang Humması Yükünde Belirgin Artış Kaydedildi",
-    "aciklama": "Retrospektif bir modelleme çalışması, 1990'dan bu yana en yaygın arbovirüs olan dang hummasının küresel yükünün belirgin şekilde arttığını gösterdi. Çalışmaya göre semptomatik enfeksiyonlar %1.209,6 oranında yükseldi.",
+    "baslik": "NHS Cerrahi Öncesi Su İçme Kısıtlamasını Kaldırdı",
+    "aciklama": "İngiltere Ulusal Sağlık Servisi (NHS), cerrahi öncesi 2 saatlik sıvı kesme kuralını güncelleyerek yeni bir kılavuz yayımladı. Güncellenen kılavuz ile hastaların ameliyata kadar su yudumlamasına izin verildi. Bu düzenleme, cerrahiye girecek hastaların operasyon anına kadar su içebilmesini sağlaması açısından önem taşıyor.",
+    "kaynaklar": [
+     {
+      "ad": "BBC Sağlık",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "baslik": "FDA Tip 2 Diyabet İçin Oral GLP-1 İlacını Onayladı",
+    "aciklama": "FDA, yetişkin tip 2 diyabet hastalarında kan şekeri kontrolünü sağlamak amacıyla orforglipron (Foundayo) isimli ilaca onay verdi. İlaç, günde 1 doz oral olarak kullanılan peptid dışı bir GLP-1 reseptör agonisti niteliği taşıyor. Bu karar, tip 2 diyabet tedavisinde ağızdan günlük kullanılan yeni bir seçenek sunması bakımından önem arz ediyor.",
     "kaynaklar": [
      {
       "ad": "MedPage Today",
-      "url": "https://www.medpagetoday.com/infectiousdisease/generalinfectiousdisease/124142"
+      "url": "https://www.medpagetoday.com/endocrinology/diabetes/124253"
      }
     ]
    },
    {
-    "baslik": "Meme Kanseri Riskini Tahmin Eden Yapay Zekâya FDA Onayı",
-    "aciklama": "Üç boyutlu mamografi görüntülerini kullanarak meme kanseri riskini öngören ilk yapay zekâ aracı FDA onayı aldı. Bu gelişme, görsel veriler üzerinden kanser riski tahmini sağlayan teknolojilerin sağlık alanındaki kullanımını gösteriyor.",
+    "baslik": "Orak Hücreli Anemi İçin CRISPR Tedavisinden Başarılı Sonuçlar",
+    "aciklama": "Beam Therapeutics tarafından geliştirilen tek seferlik CRISPR gen düzenleme tedavisinin kritik bir çalışmadaki sonuçları açıklandı. Uygulanan bu tedavi, orak hücre hastalarında görülen şiddetli ağrı krizlerini tamamen ortadan kaldırdı. Bu gelişme, orak hücre hastalarındaki şiddetli ağrı krizlerinin gen düzenleme yöntemiyle bütünüyle giderilebileceğini göstermesi açısından kritik önem taşıyor.",
     "kaynaklar": [
      {
-      "ad": "Inside Precision Medicine",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU9tdWdVRlJ1MWJzV1dFR0VFQmNSYUtUVnBvWE02SlZoaE11bEFwTnN6SGd0aFhZS29iSlMxeWNyY3E1dHFJdGZlNWpiakw5UzF0dGJZRUZPOHloaTRtdElXYUdIcy0xbVc4clVpdEN1a1BXdVVFdV9WLUhzTm95eDA5UERxMFhVY29zVTd6ajBNNTVuZjdQX3NPSkIzNFdJY014QkxwZlprS29mZ2lMbkdGQ1dwYW4xeXpUME9aanJ3ZmE3TW5jcXdjMA?oc=5"
-     }
-    ]
-   },
-   {
-    "baslik": "DeepSeek Güçlü Yapay Zekâ Modellerini Açık Kaynak Yapmayabilir",
-    "aciklama": "Çinli yapay zekâ girişimi DeepSeek, yeni bir güvenlik politikası duyurdu. Şirket, bu politika kapsamında sınır düzeydeki en güçlü modellerini açık kaynak dağıtımdan alıkoyabileceğini bildirdi.",
-    "kaynaklar": [
-     {
-      "ad": "SCMP Teknoloji",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety"
+      "ad": "STAT News",
+      "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss"
      }
     ]
    }
@@ -308,11 +301,7 @@
  "aday": 200,
  "ana_model": "gemini-flash-latest",
  "model_kullanimi": {
-  "gemini-flash-latest": 8,
-  "gemini-3.6-flash": 3
+  "gemini-flash-latest": 11
  },
- "model_notlari": [
-  "gemini-flash-latest: günlük kota dolu",
-  "gemini-3.7-flash: günlük kota dolu"
- ]
+ "model_notlari": []
 }
