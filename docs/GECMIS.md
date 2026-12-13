@@ -36,3 +36,8 @@ Depodaki commit'lerden derlendi (en eskiden en yeniye). Hepsi 29 Eylül 2026. "H
 - Yapay zekâ çağrılarına süre sınırı: Gemini 22 sn, Groq 15 sn, Workers AI 25 sn; toplam 40 sn. Zaman aşımı aynı modeli tekrar denemez.
 - Bir Gemini modeli 500/503 ya da zaman aşımı verirse kalan Gemini modelleri sona atılır, önce Groq (anahtar varsa) ve Workers AI denenir. 429'da (dakika kotası) aynı model bir kez daha denenir.
 - Denetim sonrası: süre bütçesi isteğin başından sayılır (en çok 44 sn; yapay zekâ zinciri 3 sn önce durur). PubMed/EuropePMC/NCBI isteklerine 5 sn sınır. Süre aşılırsa bekçi kullanıcıya "yanıt vermiyor" der ve kilidi kaldırır. Soru-cevapta ayrıntılı özet yoksa yapay zekâ ikinci kez çağrılmaz, kullanıcı önce 📄'ye yönlendirilir. `TELEGRAM_BEKLEME_SN` 0–25 aralığına sıkıştırılır.
+
+## Ayrıntılı özet kilidi takılı kalıyordu (13 Aralık 2026)
+- Belirti: 📌 Arşive ekle ya da 📸 İçerik adayı sırasında yapay zekâ hata verirse makalenin kilidi 2 dk kalıyordu; bu sürede tekrar basınca bot hiçbir şey söylemiyordu.
+- `detayHazirla`: kilit artık her durumda (`finally`) kaldırılır. Makale zaten hazırlanıyorsa kullanıcıya "şu an hazırlanıyor, birkaç saniye sonra tekrar dene" denir.
+- Test: `sahte_test.mjs` 24d bölümü.

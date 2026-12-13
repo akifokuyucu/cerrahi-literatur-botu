@@ -739,26 +739,40 @@ async function detayHazirla(env, pmid, sohbet, yzIzni = true) {
   }
   if (!yzIzni) throw new Error("bu makalenin ayrıntılı özeti henüz hazır değil. Önce 📄 tuşuyla ayrıntılı özeti aç, sonra soruyu yeniden yaz.");
   if (env.ONBELLEK) {
-    if (await env.ONBELLEK.get(`kilit:${pmid}`)) return null; // aynı istek zaten işleniyor
+    if (await env.ONBELLEK.get(`kilit:${pmid}`)) {
+      // Aynı makale zaten hazırlanıyor: sessiz kalma, ne olduğunu söyle
+      if (sohbet) {
+        await tg(env, "sendMessage", {
+          chat_id: sohbet,
+          text: "⏳ Bu makalenin ayrıntılı özeti şu an hazırlanıyor. Birkaç saniye sonra tekrar dene.",
+        });
+      }
+      return null;
+    }
     await env.ONBELLEK.put(`kilit:${pmid}`, "1", { expirationTtl: 120 });
   }
-  if (sohbet) await tg(env, "sendChatAction", { chat_id: sohbet, action: "typing" });
-  const m = await makaleGetir(env, pmid);
-  const tam = await tamMetin(m.pmc);
-  if (tam) await kvYaz(env, `metin:${pmid}`, tam, 30); // soru-cevap için
-  const girdi =
-    `${DETAY_TALIMATI}\n\n---\nDergi: ${m.dergi} (${m.yil || ""})\n` +
-    `Çalışma tipi (PubMed): ${m.tip_etiketi || "belirtilmemiş"}\n` +
-    `Başlık: ${m.baslik}\n\nÖzet (abstract):\n${m.ozet || "(yok)"}` +
-    (tam ? `\n\nTAM METİN:\n${tam}` : "");
-  const { veri: d, model } = await yz(env, girdi, DETAY_SEMASI);
-  const kayit = { m, d, tam: Boolean(tam), model };
-  const hatali = sayiDenetimi(tumMetin(d),
-    `${m.dergi} ${m.yil || ""} ${m.tip_etiketi || ""} ${m.baslik} ${m.ozet || ""} ${tam}`);
-  if (hatali.length) kayit.sayi_uyarisi = hatali;
-  await kvYaz(env, `detay:${pmid}`, kayit);
-  if (env.ONBELLEK) await env.ONBELLEK.delete(`kilit:${pmid}`);
-  return kayit;
+  // Kilit her durumda kalkar: yapay zekâ ya da kaynak hata verirse makale 2 dk kilitli kalmasın
+  // (önceden yalnızca 📄 yolu siliyordu; 📌 Arşive ekle ve 📸 İçerik adayı yolunda kalıyordu)
+  try {
+    if (sohbet) await tg(env, "sendChatAction", { chat_id: sohbet, action: "typing" });
+    const m = await makaleGetir(env, pmid);
+    const tam = await tamMetin(m.pmc);
+    if (tam) await kvYaz(env, `metin:${pmid}`, tam, 30); // soru-cevap için
+    const girdi =
+      `${DETAY_TALIMATI}\n\n---\nDergi: ${m.dergi} (${m.yil || ""})\n` +
+      `Çalışma tipi (PubMed): ${m.tip_etiketi || "belirtilmemiş"}\n` +
+      `Başlık: ${m.baslik}\n\nÖzet (abstract):\n${m.ozet || "(yok)"}` +
+      (tam ? `\n\nTAM METİN:\n${tam}` : "");
+    const { veri: d, model } = await yz(env, girdi, DETAY_SEMASI);
+    const kayit = { m, d, tam: Boolean(tam), model };
+    const hatali = sayiDenetimi(tumMetin(d),
+      `${m.dergi} ${m.yil || ""} ${m.tip_etiketi || ""} ${m.baslik} ${m.ozet || ""} ${tam}`);
+    if (hatali.length) kayit.sayi_uyarisi = hatali;
+    await kvYaz(env, `detay:${pmid}`, kayit);
+    return kayit;
+  } finally {
+    if (env.ONBELLEK) await env.ONBELLEK.delete(`kilit:${pmid}`).catch(() => {});
+  }
 }
 
 function detayKlavye(pmid, oy) {

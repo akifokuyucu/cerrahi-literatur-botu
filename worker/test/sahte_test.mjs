@@ -307,6 +307,24 @@ console.log(`   (sahte saatle mesaj ${hataMesaji ? Math.round((hataMesaji.t - t0
 kontrol("En kötü durumda tek Gemini denemesi", giden.filter((g) => g.metod === "GEMINI_ZAMAN_ASIMI").length === 1);
 kontrol("Kilit kaldırıldı (yeniden denenebilir)", !kv.has("kilit:42778806"));
 yavasKaynak = false; geminiZamanAsimi = false; saatKaydi = 0;
+// 24d) 📌 Arşive ekle yolunda yapay zekâ hata verirse kilit kalkar (önceden 2 dk kalıyordu)
+geminiYogun = true;
+kv.delete("detay:42776522"); kv.delete("kilit:42776522"); kv.delete("notion:42776522");
+giden.length = 0;
+await worker.fetch(new Request("https://bot.example/telegram", { method: "POST", headers: { "X-Telegram-Bot-Api-Secret-Token": "S" },
+  body: JSON.stringify(tik(111, "n:42776522")) }), { ...env, GROQ_API_KEY: "" }, {});
+kontrol("Arşive eklemede hata olunca kullanıcıya bildirildi", giden.some((g) => g.metod === "sendMessage" && g.govde.text.includes("Arşive ekleme yapılamadı")));
+kontrol("Arşive eklemede hata olunca kilit kaldırıldı", !kv.has("kilit:42776522"));
+geminiYogun = false;
+// Aynı makale zaten hazırlanıyorsa sessiz kalınmaz
+kv.set("kilit:42776522", "1");
+giden.length = 0; await gonder(tik(111, "d:42776522"));
+kontrol("Hazırlanan makaleye tekrar basınca açıklama gitti", giden.some((g) => g.metod === "sendMessage" && g.govde.text.includes("şu an hazırlanıyor")) &&
+  !giden.some((g) => g.metod.startsWith("GEMINI") || g.metod === "GROQ"));
+giden.length = 0; await gonder(tik(111, "n:42776522"));
+kontrol("Hazırlanırken Arşive ekle de açıklama verdi", giden.some((g) => g.metod === "sendMessage" && g.govde.text.includes("şu an hazırlanıyor")) &&
+  !giden.some((g) => g.metod === "NOTION"));
+kv.delete("kilit:42776522");
 // Soru-cevap: ayrıntılı özet yoksa yapay zekâ ikinci kez çağrılmaz, kullanıcı yönlendirilir
 await gonder(tik(111, "s:42778806"));
 giden.length = 0; await gonder(mesaj(111, "Hasta sayısı?"));
