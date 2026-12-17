@@ -1,46 +1,83 @@
 {
- "hafta": "3–10 Aralık 2026",
- "hazirlanma": "2026-12-10",
- "model": "gemini-flash-latest",
+ "hafta": "10–17 Aralık 2026",
+ "hazirlanma": "2026-12-17",
+ "model": "gemini-3.6-flash",
  "bolumler": {
   "kilavuz": {
    "ad": "📘 Kılavuz & Kongre",
-   "aday": 53,
+   "aday": 60,
    "ogeler": [
     {
-     "kaynak": "Stellenbosch University",
-     "baslik": "SA’s first national clinical practice guideline a boost for management of adult obesity",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNExNUVNEb2h0ekU5UHZrWmNzYzFUV0JhM0tRaHg2dDhsSTRGYnVDNEFTZEQwRjhBZGlGY1pKOUdVMXdlVWZhcEw1azBITi01QkdtMno2Mk5LOEpDSy1sYjFmU3V1cy00QnMxREVxQkw2YmNRQ1l5Q3RfR2dvS0JHaF92WDNfSGxZTGMtNDYxRXNtZW10V3RQWU9yUk5hM0JaSEM0b0s1WUYzQQ?oc=5",
-     "tarih": "2026-12-09",
-     "baslik_tr": "Güney Afrika'da Yetişkin Obezite Yönetimi İçin İlk Ulusal Kılavuz Yayımlandı",
-     "ozet": "Stellenbosch University tarafından duyurulan Güney Afrika'nın ilk ulusal klinik uygulama kılavuzu, yetişkinlerde obezite yönetimine yönelik standartları belirlemeyi hedefliyor.",
+     "kaynak": "www.healthcareexecutive.in",
+     "baslik": "LTSICON 2026 Brings Together Over 120 National and International Liver Transplant Experts",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hdlREYlhvVnZMX2J4NEgxMnNHeXp1WFNZV3B3R0RrU3h6X0FLRXpncFVpWVBfYUdVWGZ3NnJrdlBZVnVobk44d2ZtYjY0MTF1bUtha1RiSjRFVTQxdElJam1R?oc=5",
+     "tarih": "2026-12-16",
+     "baslik_tr": "LTSICON 2026 Karaciğer Nakli Uzmanlarını Bir Araya Getirdi",
+     "ozet": "LTSICON 2026 kongresi, 120'den fazla ulusal ve uluslararası karaciğer nakli uzmanını bir araya getirerek nakil cerrahisindeki gelişmeleri ele aldı.",
+     "ilgi": 2
+    },
+    {
+     "kaynak": "5 Dariya News",
+     "baslik": "India Hosts First-Ever Best of ESSO Conference",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVkR1WnNSdWdnNWRVS0didE5NR0N1YmJaN3NlLTNJQWhMaGNGYzdkMWFoT1FoZmFhckUyVXkxRi0ycUhpbndrOGFLRUhFY0FNOVdDWlZxSmp2aXY3UjM4bzBPUlFMMmVDbTkwbWpOSmIxSXJfUFJjeDd2QUs5MzViOUNzY19FNkozdHZNTDhVZ9IBjgFBVV95cUxOTHJxRkJrdEU0bDdaQURWQXRlUzh3YVRuTzF6dUJmOEZDMmJNbUFDSVpnamhERTROM1F0RF91eHlCalBKa2dvSGNLa3dfcTUzaWRxT2NoQzZyVHp6a1lfU1hVM0FFWi1qaU5JUjJPM05TWGZreFdiZjl3bk1iLWM1MUljUzFTeHM0MVQ3aU9R?oc=5",
+     "tarih": "2026-12-15",
+     "baslik_tr": "Hindistan İlk Kez Best of ESSO Konferansına Ev Sahipliği Yaptı",
+     "ozet": "Avrupa Cerrahi Onkoloji Derneği (ESSO) önderliğinde düzenlenen Best of ESSO konferansı ilk kez Hindistan'da gerçekleştirildi.",
+     "ilgi": 2
+    },
+    {
+     "kaynak": "CancerNetwork",
+     "baslik": "Tumor Treating Fields Earn NCCN Category 2A Designation in Pancreatic Cancer",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPend1MnVNak4tNjNlLXhUemlJTmpkWXhNTzRqYjJYUlRVd1hsbEpyeC05T1NGNXhORWVlVHJ1Ym5ULWI1RzN5ZWVEZnZlSzc5SzdyQlNvSE45R0t0QmRGd3BWMmEzdUI0RXpfaWFOT0sxdVE2Uzk3M2tGdFNxMV9KYXlwYzJ2alJqWER0dzV4ZG9BQ2F2Z1M1TU03WFBKX2RJd3hZQml6QndkZ3pPVU5RZQ?oc=5",
+     "tarih": "2026-12-14",
+     "baslik_tr": "NCCN Pankreas Kanseri Kılavuzunda Tümör Tedavi Alanlarına Kategori 2A Derecesi",
+     "ozet": "Ulusal Kapsamlı Kanser Ağı (NCCN), pankreas kanseri tedavisinde Tümör Tedavi Alanları (TTFields) kullanımını Kategori 2A olarak kılavuza dahil etti.",
+     "ilgi": 2
+    },
+    {
+     "kaynak": "Bioengineer.org",
+     "baslik": "China Anti-Cancer Association Standardizes Local Tumor Ablation in 2026 Guidelines",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXJyY21lUWhiY045amVfblNpN29KcnEtdXJucFI2d0Y2YUMtLUNlWkZvWkVoSzFpanNLbS1kaGZoSXl1Z0xfS2pDUG1WQlZnbGxaV19sa3p2b0VCZC1yc0NQSlhZbTdkdkhZNkNzQWduOVNackloZmFIdWN1LVZkaHBVRmQtM1dld0hOR09jaDQ5YmdXTmpSRXVsa0VqZFZrT3l4c1VMX2xvR1U?oc=5",
+     "tarih": "2026-12-11",
+     "baslik_tr": "Çin Kanser Karşıtı Derneği Tümör Ablasyonu Kılavuzunu Yayımladı",
+     "ozet": "Çin Kanser Karşıtı Derneği (CACA), lokal tümör ablasyonu uygulamalarını standartlaştıran 2026 yılı kılavuzunu açıkladı.",
+     "ilgi": 2
+    },
+    {
+     "kaynak": "The Pharmaceutical Journal",
+     "baslik": "Perioperative management of common medicines",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmN4OEpXamlRc2FfSHh6XzJ6VlozQVR4TDh4RFZSUnhyaFBqc0o3d19HY0RlRDBxbGRNYWJ5VkdkR2JsWlBEajVuQWN6TlFhODRxTzd0c3Zka2pfVjhNVXVIUm1jTnFGQ2lacWpRTnR3cXFvVHU1MENfQzJxUmI1OTFGb3hla0trdlRnM1pPNXV5VHQ4?oc=5",
+     "tarih": "2026-12-16",
+     "baslik_tr": "Sık Kullanılan İlaçların Perioperatif Yönetimi",
+     "ozet": "The Pharmaceutical Journal, cerrahi süreçlerde sık karşılaşılan rutin ilaçların perioperatif dönemdeki yönetim ilkelerini ele aldı.",
+     "ilgi": 1,
+     "benzer": 1
+    },
+    {
+     "kaynak": "New India Abroad",
+     "baslik": "Surgeons from India, UK discuss robotic training, colorectal care in Manchester",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZWtMZ2NMbDZ0TjNicmwySVNsNXJMaVc3eTEwQUNYcTFjWHpHLXhzQzVQc2RrdDl6SDhlWjdzbFVFenhjOW5PN1g5TkgyQVBqb1MtQm9KVmZmdUlJYlJyRTV1ajVReVhETU8td3JYcE9Zelo4bVFIUDkwa3FPWUFPUnZQYzlFTldVYXFiX044cENwLW91aUVHRmk2aE12Mi1NM1FZWVNUUkJyRXZ3NEhEZTJPQm05UUJ4MkN0S3lWcFcweGNnVzhQYjJVZ0U?oc=5",
+     "tarih": "2026-12-14",
+     "baslik_tr": "Robotik Cerrahi Eğitimi ve Kolorektal Bakım Toplantısı",
+     "ozet": "Hindistan ve Birleşik Krallık'tan cerrahlar, Manchester'da düzenlenen toplantıda robotik cerrahi eğitimi ve kolorektal hasta bakımını tartıştı.",
      "ilgi": 1
     },
     {
-     "kaynak": "springermedicine.com",
-     "baslik": "Operationalizing patient engagement in surgical guideline development: early implementation experience",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTlxOGcyV1RIcjM2Y0gteE1RWldlaHFGcmRiTVdkT250aFdkbU1WM3REaHl4T1pIaExuR1l1NzljMDJZUWJ2MTdkRHg3RGd0THJ6Z3dmSEp0ZGt5NXRqYXNrTmxISXhzRE8xS3VwcGUwZXd5YUxQaTM0bVRtSmpUMlU3X2NmV3UyT3BCcGpUSXFscVlpUVJTb3RualQ3MXZUcHVaMkgwbjh6UQ?oc=5",
-     "tarih": "2026-12-07",
-     "baslik_tr": "Cerrahi Kılavuz Geliştirme Süreçlerinde Hasta Katılımının Uygulanması",
-     "ozet": "Cerrahi kılavuzların hazırlanmasında hasta katılımının operasyonel hale getirilmesine yönelik ilk uygulama deneyimleri ve metodolojik yaklaşımlar incelenmektedir.",
+     "kaynak": "BBC",
+     "baslik": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85ZE5yZGR5LTVjYTIwLUtTaFRLcEVBcUpUek1pRVI2MVE1UkxTUk8tVUtLUTNma01Dck8zNlZMREIzc2pmWDhQVnlaSDVYZU5mcTN1c29Pby1IemM?oc=5",
+     "tarih": "2026-12-12",
+     "baslik_tr": "NHS Cerrahi Hastalar İçin Su Kısıtlaması Kuralını Kaldırdı",
+     "ozet": "Birleşik Krallık Ulusal Sağlık Servisi (NHS), ameliyat olacak hastalar için uygulanan eski su içmeme tavsiyesini yürürlükten kaldırdı.",
      "ilgi": 1
     },
     {
-     "kaynak": "Medical Dialogues",
-     "baslik": "3 feeder qualifications to MCh, DrNB in Surgical oncology",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVmtyLTdReVdUTllWSGFUbUhLVWhLdmFuRUhtNGNKenhhdUd1X1JFVkJsSG0yMUM5cEJrR2d3OTJPc05hOWI2NUlMUnNISnllX1RoaXpWTXZ3alpRa1c5cjFUcGcxenRkb2ZYdjRBd2hWdFRtenczcWlUZWh6eDdsRDRvWEtneWt3Q25QcmNvOU9PY3hGM0FoS2dudUliSDh5aVAxVnMyR0E2WXR0Wi1GVmlEMUlpdVNOUlc1SWNuczVLNzU4empTTNIByAFBVV95cUxNVmtyLTdReVdUTllWSGFUbUhLVWhLdmFuRUhtNGNKenhhdUd1X1JFVkJsSG0yMUM5cEJrR2d3OTJPc05hOWI2NUlMUnNISnllX1RoaXpWTXZ3alpRa1c5cjFUcGcxenRkb2ZYdjRBd2hWdFRtenczcWlUZWh6eDdsRDRvWEtneWt3Q25QcmNvOU9PY3hGM0FoS2dudUliSDh5aVAxVnMyR0E2WXR0Wi1GVmlEMUlpdVNOUlc1SWNuczVLNzU4empTTA?oc=5",
-     "tarih": "2026-12-07",
-     "baslik_tr": "Cerrahi Onkoloji MCh ve DrNB Programları İçin Üç Giriş Yolu",
-     "ozet": "Cerrahi onkoloji alanındaki MCh ve DrNB üst ihtisas eğitimlerine başvuruda kabul edilecek üç temel uzmanlık alanı belirlendi.",
-     "ilgi": 1
-    },
-    {
-     "kaynak": "News-Medical",
-     "baslik": "ACS launches first national registry to collect standardized clinical data on obesity treatment - News-Medical",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOGdIYlZ4SUQ2V2xVYXkzR2ZDZnhQNUs0WVNFdWxlYVc1ODEzdmR3ZFNKY093T2p1Uk9Ma0gtS3d2bHFVbkFqNWdNUFRqVjRWTWdOZi1sOWNFMm9mbnBiWjNQeXZFYWx1LVhtdVRqVnhCV2tfOGtWWm14NllqX2lLVkV2MUZpS1NZeV9vdE5XT2xibVB4SVlWQ2xSSkJ6UnVQNzFLYkhyZ0VnTXhsS2xfYVhxNVJDUkszY0tTVnUwU0NTd2hiUHRpR3hYQm5OVTlJWmM4Q3JfVkktcWs?oc=5",
-     "tarih": "2026-12-05",
-     "baslik_tr": "ACS Obezite Tedavisi İçin İlk Ulusal Veri Tabanını Başlattı",
-     "ozet": "Amerikan Cerrahlar Koleji (ACS), obezite tedavisinde standart klinik verileri toplamak amacıyla ilk ulusal kayıt sistemini kullanıma sundu.",
+     "kaynak": "The Telegraph",
+     "baslik": "NHS scraps ‘no water before surgery’ advice",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnVCVC1tb1hfSHJaX3hWN3lrUGc4WkNjbkoyRzFOa1ViYmVmU0JlRC1tRWt1OTRvT3luSDFLNnpIdlZLcHRjbV9MM29hMmMtZ01fNlVfOUxvb3o0a1pmWF9kQTVxRnhSSGtpd1NHcktOZ0tNTWdGU0NqZFpaVjFZR3FSUUpsZktITHUzQUJXRQ?oc=5",
+     "tarih": "2026-12-12",
+     "baslik_tr": "NHS Ameliyat Öncesi Su İçilmemesi Tavsiyesini Kaldırdı",
+     "ozet": "NHS, ameliyat edilecek hastalar için cerrahi öncesinde tamamen su içilmemesi yönündeki geleneksel tavsiyesini uygulamadan kaldırdı.",
      "ilgi": 1
     }
    ]
@@ -50,76 +87,80 @@
    "aday": 60,
    "ogeler": [
     {
-     "kaynak": "매일경제",
-     "baslik": "Surgical Robot Links Jeju Patient to Seoul Doctor 450 Kilometers Away",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hZkstZV9lSUpvTkVGRWVTSnM3RXNzcl9YVDBNR0NtdEY0WVllVklNeXVRMFFkMko1Nk1NN2dNajZqZTdTdm1Ea204dldBUnFWQnVj?oc=5",
-     "tarih": "2026-12-07",
-     "baslik_tr": "Cerrahi Robot ile 450 Kilometreden Uzaktan Ameliyat Gerçekleştirildi",
-     "ozet": "Cerrahi robot teknolojisi sayesinde Seul'deki bir cerrah, 450 kilometre uzaktaki Jeju'da bulunan hastayı ameliyat etti.",
+     "kaynak": "Mugglehead Investment Magazine",
+     "baslik": "Elutia gets FDA 510(k) clearance for Unity surgical matrix ahead of NXT‑41x filing",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWNDBzRmlGR1Rxd1BZc05hN1JxNk42QU1BWnB3M2pOT0dDN3FFMC05SUp1eUV0LTliUTRZS3h2bGMxZjdLeXFtOVJvaFNoQVNDd3RNMUJROW96ajh0QldwV1BzZzA4VFFNVW16Zm9Wcw?oc=5",
+     "tarih": "2026-12-14",
+     "baslik_tr": "Elutia'nın Unity Cerrahi Matriksi FDA 510(k) İzni Aldı",
+     "ozet": "Elutia, Unity cerrahi matriksi için FDA 510(k) ruhsatı aldığını duyurdu. Bu onay, şirketin NXT-41x başvurusu öncesinde gerçekleşti.",
      "ilgi": 2
     },
     {
-     "kaynak": "Medtech Insight",
-     "baslik": "FDA Panel Weighs Cybersecurity Measures For Remote Surgical Robots",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNR2R1T1JEQ0E5TG1iM3llOGtkNWthODRzMVdDNUhnWVhXNThnQmVDdXVLMnFlOWRGc3JSdEhkZHkwU2o0MDBfempreVRUUUlYbG5vdFd2SUdvZzVnaF8tTGZxZV9wM3d0Zm1lRGJaSzEwUGVkbFZiSDZFSW9QX3pGTkxqX0JlNjlGczRYaXpqOEZtX1JCenlHb0dtakdxUWVWRFBqNUw2TEMxSmphVWVqQlh1UE4wTkJqTVByZGtUQzhOUVFNOGpqU0dNSWIzTnBiVmljTDhBZmt6dUhBczhjODlNaDhkeUI0YkRwTHFZQXh1dVJZdUc1NnFzQzYtMUg0QTFaTUp2Zw?oc=5",
-     "tarih": "2026-12-05",
-     "baslik_tr": "FDA Paneli Uzaktan Cerrahi Robotlarında Siber Güvenlik Önlemlerini Görüştü",
-     "ozet": "FDA uzman paneli, uzaktan yönetilen cerrahi robot sistemlerine yönelik siber güvenlik gerekliliklerini ve düzenleyici tedbirleri masaya yatırdı.",
-     "ilgi": 2
-    },
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Robotic Surgery Market to Reach USD 63.73 Billion by 2035 as OTTAVA Lands Its First U.S. Hospital and Hugo Wins General Surgery Clearance",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNl9EQ3VxMklmUHJRelprT0NTYXF0b1dpNlRubGxEZy04Ni1GMWVSZHMzUnJiZzAydXZ2OVhlaVNVWEFyMl83Wk9KSWEyTXdNSWw5dDVjcHZneURLVmpQdnVqSnhWX3FiVHN0QkNVaEVpVkVlOWVaTy1QaUJ6eVV1RWhPNUE0aWRSM3BkaGt5bERGWGlkRjc2WQ?oc=5",
-     "tarih": "2026-12-05",
-     "baslik_tr": "Hugo Robotik Cerrahi Platformu Genel Cerrahi İzni Aldı",
-     "ozet": "Hugo robotik cerrahi sistemi genel cerrahi için yasal onay alırken, OTTAVA cerrahi robot platformu ABD'deki ilk hastanesine teslim edildi.",
-     "ilgi": 2
-    },
-    {
-     "kaynak": "insights.citeline.com",
-     "baslik": "Surgical Robotics Leaders Address Risks, Benefits Of Remote Telesurgery During Public FDA Workshop",
-     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOcGFFd0lnMmtJUzhSeVdaMFd1eGJ1SkZ6OFByVTJuQTVLZ2FSSU90dGpYLVBOWk9aWEdKdWdUX3JMQXJlTXdFQ0dDZl8weU5QeXQ2b3Q5NlhVWGNrN0NPZERqelg3ZnRldGlBbWdTaEU2ODg0NGwxT3pZVXhKUTI0d0dLVzRqOF9CdnVDRjdkMkdTa3ZrVzQtdnNyMFhtM0pqaFdRRDNVWW9oOEZNNlYtVTlfTWhheXRiVkU2djdxRmFSVWJsM0w3bUt5R1RqcHU4c3BpZ2FKN3I2aUpJbUw2N0FNM2hUVUZoQmJ3SEJtb19lX3pNWFZKMThrejFzVW5ETmlqVDJ6N3VfNlZ4UGVhWm4zb0o2MF8wTFFyQllkaEgtMnJxZTROZ3NOV0J0ZUo4?oc=5",
-     "tarih": "2026-12-04",
-     "baslik_tr": "FDA Çalıştayında Uzaktan Teleserrahi Risk ve Faydaları Ele Alındı",
-     "ozet": "Cerrahi robotik liderleri, halka açık bir FDA çalıştayında uzaktan teleserrahi uygulamalarının faydalarını ve olası risklerini tartıştı.",
+     "kaynak": "MassDevice",
+     "baslik": "Medtronic to fold Hugo, Sentire robots into one surgical platform",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREJSTGJMWTdUV2g5TWdYTU94YmVGbU0yQjJTRGhRaUxiblpfYjl2Qm5VYlZBODBEREZsNVpYWUIyUlBUd01kd2JROGdHaF9FN2U0V1FyTHdNQzlmRTFvM2lVTmIxZUx3UEpHNUFkRWNKakJCS081NWtkUnRDUU1oNkdQNzhCYWFNN2dVZU5Vd0E4MHhKLTgw?oc=5",
+     "tarih": "2026-12-11",
+     "baslik_tr": "Medtronic Hugo ve Sentire Robotlarını Tek Platformda Birleştiriyor",
+     "ozet": "Medtronic, Hugo ve Sentire robotik sistemlerini tek bir cerrahi platform altında birleştirmeyi planlıyor.",
      "ilgi": 2
     },
     {
      "kaynak": "FDA 510(k)",
-     "baslik": "cureVision cv.MESH",
-     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262099",
-     "tarih": "2026-11-25",
-     "baslik_tr": "cureVision cv.MESH için FDA 510(k) İzni Alındı",
-     "ozet": "cureVision firmasının cv.MESH adlı ürünü, Genel ve Plastik Cerrahi paneli kapsamında FDA 510(k) eşdeğerlik onayına hak kazandı.",
+     "baslik": "KARL STORZ Flexible Video Choledochoscope (11292VSE, 11292VSUE)",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252836",
+     "tarih": "2026-12-01",
+     "baslik_tr": "KARL STORZ Esnek Video Koledokoskop Cihazına FDA 510(k) Onayı",
+     "ozet": "Karl Storz firmasının esnek video koledokoskop cihazı (11292VSE, 11292VSUE) FDA 510(k) eşdeğerlik onayı aldı.",
      "ilgi": 2
     },
     {
-     "kaynak": "FDA 510(k)",
-     "baslik": "Edison System",
-     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261233",
-     "tarih": "2026-11-23",
-     "baslik_tr": "HistoSonics Edison Sistemi İçin FDA 510(k) Onayı Aldı",
-     "ozet": "HistoSonics firmasının Edison Sistemi, FDA Genel ve Plastik Cerrahi panelince incelenerek 510(k) kapsamında eşdeğer bulundu.",
-     "ilgi": 2
+     "kaynak": "Cedars-Sinai",
+     "baslik": "Galleri Blood Test Wins FDA Approval - Cedars-Sinai",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1JCWnVJVWJCT0NZblRKTGFpcVNEWndDS3BwMElZc0NzUGlySGlHUHdtZHFvcWFTWlUwZnhCeTdiMkt4Y0U2QldpNDIwdTd5eGt6ZnMwaFlQd2llUHN5WmZqcjVhZ0RGTlc1ZjB3NWFjNlJYRURLN1RId3lRbG5TTzctc2ZULXoxdlJfQzZ2REZhZ3RIYXRXMDRmU3paSnQwcDMwQWlVdmRpRk5DaGN2bFVtb1pTcG5vVFg2OA?oc=5",
+     "tarih": "2026-12-16",
+     "baslik_tr": "Galleri Kan Testi FDA Onayı Aldı",
+     "ozet": "Cedars-Sinai, Galleri kan testinin FDA onayını aldığını duyurdu.",
+     "ilgi": 1,
+     "benzer": 2
     },
     {
-     "kaynak": "BigGo Finance",
-     "baslik": "CMR Surgical CEO Colella: 270 Robots in 35 Countries and a Deliberately Delayed U.S. Launch",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQdWJvU3JqOUhWZmpsY1czaEVmOGI2enJBNy1RajAzZzllbzNIc2xnX3JPUXkxLXlsYWtWVEJFM1lDU0IxYlkzcDhxbkdqMkcybFBiUHBLcXJrOE0?oc=5",
+     "kaynak": "BioWorld News",
+     "baslik": "Hong Kong builds next generation of surgical robotics startups",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXdQbHlNVnN2d005TUx3ZzVDSGphc2dTQjVwT3IxYWlRQjRKaTZGYnhsY1pNLV9XR1dtZFo3WFV4ZkhMYmJmanJ5dmo5LThsRmlSVWVvZmNDeW05VWZIWEduOEpTaEJKRkdxbkRCN3o0Ul9KcWxkVlE4MkU5cmswQmJOdHhLcXZsLTE1TE1sZEhvRU0waDVXOVZ6T25PTjZlajFTc3JB?oc=5",
+     "tarih": "2026-12-15",
+     "baslik_tr": "Hong Kong Yeni Nesil Cerrahi Robotik Girişimleri Geliştiriyor",
+     "ozet": "Hong Kong, yeni nesil cerrahi robotik girişimlerini destekleyerek medikal teknoloji alanındaki ekosistemini büyütmeyi hedefliyor.",
+     "ilgi": 1
+    },
+    {
+     "kaynak": "Vascular News",
+     "baslik": "One-month post-approval study results for Gore Excluder TAMBE published in Journal of Vascular Surgery",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVURfWWpLLUprVVhDZFF3cXFpbDlSaUNtc2FVTzFfbnh0eWczOGhGSENVMFV3dVhUOTBXYmNJRF80R0JmSVJGSnZ0elZPNWZTWmxjZ0tKa3RLeVA5d2JJenU2SkZFd3lTUEw3akVaeUFRNlVUU3FzRFBYNlBzMG01ZXJYNk85REFUUlZTNFgwSy1Rb1poTmU3T3Q1czJUVFI1b1RIaVc4N1FMTjJhODNldHdTczlzc2dHaWYtM0RzM1p1Ti13SzBJ?oc=5",
+     "tarih": "2026-12-15",
+     "baslik_tr": "Gore Excluder TAMBE İçin Bir Aylık Onay Sonrası Çalışma Sonuçları",
+     "ozet": "Gore Excluder TAMBE sisteminin bir aylık onay sonrası çalışma sonuçları Journal of Vascular Surgery dergisinde yayımlandı.",
+     "ilgi": 1
+    },
+    {
+     "kaynak": "Cardiovascular Business",
+     "baslik": "FDA clears AI software that flags incidental findings in chest CT imaging",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3JzOWJtcE80U2thd1FkREp1MlFFNHNXRzhvWjF6T0I0OFNaY25HaWlNR3hyTDMzcnItdnhockVST1A1Ymo1R3NGYnFBdHQ5d3ZxWjllODRsRUJFUTNSU3BZTy0yYkVGb2ZqdzFBSUVDRl9nQ1BTb3RZM1JqQXV3YU9MYmprRHlGWllNUXF4ak9XMW5ISHdJQjFLaS02ZmtQcGVvc0FtWUlfZnh1VVdna3AtcEU1cjBnRmp1UWRnTVQ?oc=5",
+     "tarih": "2026-12-11",
+     "baslik_tr": "FDA Göğüs BT İncelemelerinde Rastlantısal Bulguları Saptayan YZ Yazılımını Onayladı",
+     "ozet": "FDA, göğüs BT görüntülemelerinde incidental bulguları tespit eden yapay zekâ yazılımına onay verdi.",
+     "ilgi": 1
+    },
+    {
+     "kaynak": "3Druck.com",
+     "baslik": "CustoMED Receives FDA Clearance for 3D Software for Personalized Surgical Planning",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX3hRS3NMV3F5c0FRb0VIVjBGbnhnNzR5aTBNZnNCQWthVEJMZzFuVmNXLUJoa2Y3VVJoNHpOa2FVNk1mOXk4TDdfb3ZrWE41Nk4yTzJ1MkkxdkE0amNqWTNyUDRCeE4tc2Rtd1ByQ1BRVl9Vemh2X1NERm10ZXo1Rl81SFp2YXRSaXgycU43Ym52cGhqbnhNWGlHNFozd2VIbUlkVTZ4TUpzekNMNzFLNFVTaW1OMXdOdzNiSlNaN2xLbVU?oc=5",
      "tarih": "2026-12-10",
-     "baslik_tr": "CMR Surgical Sistemlerinin Küresel Dağılımı ve ABD Lansman Planı",
-     "ozet": "CMR Surgical CEO'su Colella, robotik cerrahi sistemlerinin 35 ülkede 270 adede ulaştığını ve ABD lansmanının bilinçli olarak ertelendiğini bildirdi.",
-     "ilgi": 1
-    },
-    {
-     "kaynak": "Orthopedics This Week",
-     "baslik": "CustoMED Receives FDA 510(k) Clearance for its 3D Visualization Platform, Supporting Surgical Planning and Accelerating Patient-Specific Treatments in the U.S.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUXllNU5vYzdFZEhXWk1TSVZTM0hSd0t3ODkydWkwRW5KcGlDN2VJdWp4dkQ4SXk3MG13WjJyMlNvSENRU3h6UUdMX2xmd0h6M0Rfb3Z3WHZVUm4yamRFNVdxaU9CYWVhbm16OXRVZFpMZUNGdTJGVzBtV2RTcVBNY21NOVNzVHRsLUU0b2w1Wkt4MnFBN0hJR1NwZEtHa2lQYmV5Q2xKbTIxRTNtRlpJenlTSzhMTFhRdWJ6UzFnNGxEd1lVczhGR2x1SnQwdmlIdkloa0JlWDNJX0l5MWZxT0ZWZTNiVUFIQjFVOFg5Z3pMMjJqZnVTdG9VRTZlTTlLbUd5XzZvVmIzOVRtZmhQalZB?oc=5",
-     "tarih": "2026-12-09",
-     "baslik_tr": "CustoMED 3D Cerrahi Görselleştirme Platformuna FDA 510(k) İzni",
-     "ozet": "CustoMED'in cerrahi planlama ve kişiselleştirilmiş tedavileri destekleyen 3D görselleştirme platformu, ABD'de FDA 510(k) izni aldı.",
-     "ilgi": 1
+     "baslik_tr": "CustoMED Kişiselleştirilmiş Cerrahi Planlama Yazılımı İçin FDA Onayı Aldı",
+     "ozet": "CustoMED, kişiselleştirilmiş cerrahi planlama amacıyla geliştirilen 3D yazılımı için FDA 510(k) izni aldı.",
+     "ilgi": 1,
+     "sayi_uyarisi": [
+      "510"
+     ]
     }
    ]
   },
@@ -128,216 +169,186 @@
    "aday": 60,
    "ogeler": [
     {
-     "kaynak": "Avrupa Gazete",
-     "baslik": "Yeni Parti Samsun Milletvekili Murat Çan: 'Genel cerrahi kadrosunun yüzde 86'sı boş kalmış'",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXllOUw3bUVYQzhDSU9wNlVGUnNRalAzZkFDanE0eG41R2tCNTNQVVNKS0MyV3JJZ1VidFZpc25fS1d5c1J1YXA3RXlzb0hrbEZjalk5ZFYxTi1sSW9mc3lvaV94em9vVWFURVZFOWR0NkNEbExiVGZ2VFNCbHhMeWhoclRQMzJHRkZmdUg1elJOMVFtazRFVEhaTFRzR2tZTmw1N2x4Ynk4UDlYd0VKUkhXZWRXd3o3X1E?oc=5",
-     "tarih": "2026-12-09",
-     "baslik_tr": "Genel Cerrahi Kadrolarının Yüzde 86'sının Boş Kaldığı Belirtildi",
-     "ozet": "Samsun Milletvekili Murat Çan, genel cerrahi kadrolarının yüzde 86'sının boş kaldığını açıkladı.",
+     "kaynak": "Sağlık Personeli Haber Net",
+     "baslik": "TTB Kanunu'nda Değişiklik Teklifi Meclis'te: Hekimlere Yeni Disiplin Düzenlemesi",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWpsdUxXS1ZlUkU3eHNhY3dMTXRkWWUwUlVyU1BMTHk2Y18xVXM3YXlIZ3NBbUVXRHllUGdIdFh4c3N2WHMxNWNpR1hLRUtxUFRPVHJ4R0VzSzQwTExhSHl2eVA1UVdHTE9NeTM0SjZUazVkMjZBV3pKVEI3cWhBaVU5SnluUkltQkdfdG9CVV91ZFBKb3hMcGNZYnl4OV9senpZN2tRTnJSYkZOb2U4N0JtS28?oc=5",
+     "tarih": "2026-12-16",
+     "baslik_tr": "TTB Kanunu Değişiklik Teklifi Meclis Gündeminde",
+     "ozet": "Hekimlere yönelik yeni disiplin düzenlemelerini içeren TTB Kanunu değişiklik teklifi Meclis'e sunuldu.",
+     "ilgi": 2
+    },
+    {
+     "kaynak": "Sağlık Aktüel",
+     "baslik": "Türk Cerrahi Derneğinden Endoskopi Açıklaması: \"Esas Olan Branş Değil, Bilimsel Yetkinlik\"",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdndyN05Oc2pWQUVFX2NMZG4yWGxSNEFZRktKbXpOeFZCSTR0NmdFVFhIelNpM1p6WU1wUHpia2xJakdBV2tRek1QS1B3TFpXdnl6eE0zWWU1cXBzTEpDczZ4ZGN4UFh0VldOR2tieGkzU3k2UDJhMzNkNW5jNU1CbUNSMDFIaVJCRVdUZkI1bkpXaTNGUmtsWU1uSElNN0J0a01MRmtXVk0xV05fejlfcXVTb2c0TkduYk0wOFBZV3ZyRWc?oc=5",
+     "tarih": "2026-12-15",
+     "baslik_tr": "Türk Cerrahi Derneği'nden Endoskopi Açıklaması",
+     "ozet": "Türk Cerrahi Derneği, endoskopi kullanımında esas olanın branş değil bilimsel yetkinlik olduğunu açıkladı.",
+     "ilgi": 2
+    },
+    {
+     "kaynak": "BirGün Gazetesi",
+     "baslik": "TTB'den Sağlık Bakanlığı Teftiş Kurulu’na resmi yazı: REDES’in bilimsel dayanağı açıklansın",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXhCVnd2S3dsTmkzbWVsaGdGT1J5dDZFTWl4dkpRa0pmZkcxZmExTjYyVGJ4aTNJYWJPTWNuQ2JJYVFHaHFhMi1Vc1dwWmZNMVNPYXM2ZkFha2xlSk5RQkFObnRaMDBZUXExTWlUSDRJakNEbkhvQmxYM2Rfb19fcDNnbkx6aDJ1WGhCcmdTSThXX3V4a0ROem1aNElhVENTRE9JTnY1V1kwT2h3RFBuLTEtZkREOGlaNkRDOVNodkVuQQ?oc=5",
+     "tarih": "2026-12-15",
+     "baslik_tr": "TTB'den REDES'in Bilimsel Dayanağı İçin Resmi Yazı",
+     "ozet": "TTB, Sağlık Bakanlığı Teftiş Kurulu’na başvurarak REDES uygulamasının bilimsel dayanağının açıklanmasını talep etti.",
      "ilgi": 2
     },
     {
      "kaynak": "Türk Tabipleri Birliği",
-     "baslik": "TTB, Üniversite Hastaneleri Koordinasyon Komitesi Kurulması Hakkında Karar’ın İptali İçin Dava Açtı: Üniversitelerin Özerkliği Ortadan Kaldırılıyor",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzVYYnlFeWREalNjZXM4VFg1ZFduZ0ZHblN5RTc3MXR0Tkk5amtwMGZFVXMxZ3ZNMkFTMkJZUHBSeVd6dnRrUHRSVVMwa28tTUNTTFZfS2JpMnlpS1c0VHJwVEF4YWFIRU1sRGdnNnhrRVVaZnlsNk5wWmpaQ002R2pmTzE4MF9r?oc=5",
-     "tarih": "2026-12-08",
-     "baslik_tr": "TTB Üniversite Hastaneleri Koordinasyon Komitesi Kararının İptali İçin Dava Açtı",
-     "ozet": "TTB, üniversitelerin özerkliğini ortadan kaldırdığı gerekçesiyle Üniversite Hastaneleri Koordinasyon Komitesi Kurulması Hakkında Karar'ın iptali için dava açtı.",
-     "ilgi": 2
-    },
-    {
-     "kaynak": "www.filashaber.com",
-     "baslik": "TTB UYAP ve e-Nabız Entegrasyonuna Karşı Hukuki ve Etik Uyarıda Bulundu",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2pBRHBkVnBNWGo2Z3o0WkNBcWV0N3FLSk9XQlhQSzJiS1NHMEFuWUM2c1U0eWo1OHE1elZoQU1fUzZENWxyNXJzSzlRLVFRX3B4cG90bkMxdUJvakNZSU5vOU95Q3lOQTJHdjBTX3U5RlRoR3lCQ3R6a3NUb185eVVMVlFhT19BcWU5Ukp0RGZNbUJ3S2oyN0FaZkdDMVJtTG04bkVwR3ZuUQ?oc=5",
-     "tarih": "2026-12-08",
-     "baslik_tr": "TTB'den UYAP ve e-Nabız Entegrasyonuna Hukuki ve Etik Uyarı",
-     "ozet": "TTB, UYAP ve e-Nabız sistemlerinin entegrasyonuna karşı hukuki ve etik uyarılarda bulundu.",
-     "ilgi": 2,
-     "benzer": 1
-    },
-    {
-     "kaynak": "Türk Tabipleri Birliği",
-     "baslik": "TTB, Hekimleri Yetki Alanı Dışındaki İşlemlerden Sorumlu Tutan MEDULA Onayı Düzenlemesinin İptali İçin Dava Açtı",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXFzMllfZlMyZFl5OUREWFVBbEFyZ1kzYm9xRXpjWVZ2Z1BiTXBxRUNId2dRZ29vTVduX0lyNnUyMTJaTUkyNEJPNjdpbTJ1QS1OSFg1TUMzYm5qWE82T0pnWE5OVkxnelBXQWpvcFU5cFVkTW4zcnhoVGxudXdkZDAwcjdJR2pX?oc=5",
-     "tarih": "2026-12-04",
-     "baslik_tr": "TTB Yetki Dışı MEDULA Sorumluluğunun İptali İçin Dava Açtı",
-     "ozet": "TTB, hekimleri yetki alanı dışındaki işlemlerden sorumlu kılan MEDULA onayı düzenlemesinin iptali için hukuki süreç başlattı.",
-     "ilgi": 2
-    },
-    {
-     "kaynak": "Son Dakika",
-     "baslik": "TTB, hekimlere e-imzalı onay yükü getiren MEDULA düzenlemesine Danıştay'da dava açtı",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZXRJY002WG5yOUhzcURYTWVpeXhpUG0wWWowM3FFY2NRZ2Q5ZExEZElsQmJ3NHpvSHNkWW9lN2FrWFpVakxpXzVRc2thS2F0bFcyTkpXVjVtUzd2c0NZdlF4Q0lSYjlMMXp2aklzTDN4bTUyMXVjM3d0NDQ1MC16blAzOHNBNkJETm9WWHh6RjYyM2x1R1BkczNvUDFuQ0pD0gGcAUFVX3lxTE1CVE94M2M2ZEluZGcyQlNxTm9nR0hRQlpncnVQVkMwSEF1angyWmRPZjFaZ3pyV3Z4cXdZckh1MEpobkUwdENmZFpHTnJ6YVBnRkZ5RnowQkZORFdWQ2hfRHE2aENrRzZzQTRTTGM4MlFoXzliT2o4R1h3dndhWmszTjVHOUlUNk8wazFlNENCUGNBMkFocGlRVlFtVw?oc=5",
-     "tarih": "2026-12-04",
-     "baslik_tr": "TTB'den MEDULA'daki E-İmzalı Onay Şartına Dava",
-     "ozet": "TTB, hekimlere e-imzalı onay zorunluluğu getiren MEDULA düzenlemesinin iptali talebiyle Danıştay'da dava açtı.",
+     "baslik": "XXXII. Tıpta Uzmanlık Eğitimi Kurultayı Ankara’da Yapıldı",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbVVMV3BHSFRhQUpJRE9LOVQ3Y3FqRXNlaVRydUpvaVBkSGgxOVdXc01EcDF1RWt4SUxIbXQ3Q01wNk5vVkxWakMzLTRnWkl0WDlEVlJPU3VhRS15WWtZLUh4SHk3ZHduQ0duVkJ4bmNNd3VLU05sMDBlVWpCS1gtQ0VHSmdqSzNC?oc=5",
+     "tarih": "2026-12-15",
+     "baslik_tr": "XXXII. Tıpta Uzmanlık Eğitimi Kurultayı Ankara'da Yapıldı",
+     "ozet": "Türk Tabipleri Birliği tarafından düzenlenen XXXII. Tıpta Uzmanlık Eğitimi Kurultayı Ankara'da gerçekleştirildi.",
      "ilgi": 2
     },
     {
      "kaynak": "Türk Tabipleri Birliği",
-     "baslik": "TTB Genel Yönetim Kurulu, 12 Aralık Mitingi’nden 14 Mart Tıp Haftası’na Uzanan Mücadele Programını Görüştü",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9zbW1yb2RmSThlVGoyd091WEphTzZCWDVla0o3R3FfX2s5QWlYTDB4VUlhcDZpaEhsR0JIRjFDVWdUSUh1?oc=5",
-     "tarih": "2026-12-08",
-     "baslik_tr": "TTB GYK 12 Aralık Mitingi ve Mücadele Programını Görüştü",
-     "ozet": "TTB Genel Yönetim Kurulu, 12 Aralık mitinginden 14 Mart Tıp Haftası'na uzanan çalışma programını ele aldı.",
-     "ilgi": 1
+     "baslik": "“Türk Tabipleri Birliği, Sağlık Meslekleri Kurulu’nun Yetki Aşımına Karşı Mesleki Özerkliğini Savunmaya Kararlıdır!”",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVh0WER0ZkdteHpWMnh5ZUQ5eHpCZmhKOTlWSFh1YkFhRU1famM4WmFBb3NkZkd5UVZFS2hjNU90VlFuSTR3TUQ2bmpEOFUyYUFwTkFzZmVlUkY5VE5zaXFpVk5PcF82R3YzWmtGTngxdExkQ0ozQlh3N0RhMElBcmVTTDd6MmZN?oc=5",
+     "tarih": "2026-12-14",
+     "baslik_tr": "TTB'den Sağlık Meslekleri Kurulu Yetki Aşımına Karşı Açıklama",
+     "ozet": "Türk Tabipleri Birliği, Sağlık Meslekleri Kurulu’nun yetki aşımına karşı mesleki özerkliği savunmaya kararlı olduğunu belirtti.",
+     "ilgi": 2
     },
     {
-     "kaynak": "T54",
-     "baslik": "Karadan Gemideki Hasta Ameliyat Edilecek: Ekipte Sakaryalı Profesör Var",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzlkRnFJVkRZRW9fbk40OTRUY3NENG5EYTFoWXIwaWkwTVN0WE9OQkd4SjVZeG81d1YyREd0WUoydnVhUGdwS211eDVteVFjdDZlcUtkNjBvU0t1RFplNWtVZC1uUjVYVmszMG9hNXRzVDVvdVV2QnhuZjdkcUVncDhtUDg3dElrY2lIZXoyNS1FMkM1UVJJWUcxU0lPMWhlQ3NiOElkYVFGdlY40gGsAUFVX3lxTE1XOWRGcUlWRFlFb19uTjQ5NFRjc0Q0bkRhMWhZcjBpaTBNU3RYT05CR3hKNVl4bzV3VjJER3RZSjJ2dWFQZ3BLbXV4NW15UWN0NmVxS2Q2MG9TS3VEWmU1a1VkLW5SNVhWazMwb2E1dHNUNW91VXZCeG5mN2RxRWdwOG1QODd0SWtjaUhlejI1LUUyQzVRUklZRzFTSU8xaGVDc2I4SWRhUUZ2Vjg?oc=5",
-     "tarih": "2026-12-08",
-     "baslik_tr": "Karadan Gemideki Hastaya Yönelik Uzaktan Cerrahi Operasyonu Planlanıyor",
-     "ozet": "Karadan gemide bulunan bir hastanın ameliyat edileceği projede cerrahi ekip bünyesinde Sakaryalı bir profesörün de yer aldığı bildirildi.",
-     "ilgi": 1
+     "kaynak": "Saray Medya",
+     "baslik": "Doktorlar kasık fıtığı kursuna katıldı",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcWZJY0VEbHRFejY2NWdyNFRDOUVPaTMyVW85OE0tbXlHWmNRVHZjbnB3RGQ0Tkw3OXl4NUhtSjV2RWdKWEJUY3lUVERGbUdvQjBSNGlhdkRmV2NjdE8tUElDQkU5UkJCOERVdjdxTnhlaXJaYUlJR3VqTzJ0STVpaUVaWU9Hdw?oc=5",
+     "tarih": "2026-12-14",
+     "baslik_tr": "Hekimler İçin Kasık Fıtığı Eğitimi Kursu Düzenlendi",
+     "ozet": "Hekimlerin katılımıyla kasık fıtığı yönetimi ve cerrahisine yönelik eğitim kursu gerçekleştirildi.",
+     "ilgi": 2
     },
     {
-     "kaynak": "Evrensel",
-     "baslik": "Özel hastane hekimlerinin hak kayıpları çalıştayda ele alındı: Güvenceli çalışma vurgusu",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMW5GV1BQM0NlVGkwRW9UYmRjV0pYMFdiRDlqaEZLOXV3WEtYakswMnY1V0hMYmV5YXgzMl9OZ0ZlTEU0WEF0cndjbWlFZkJOSU5pSzRHNnZNM1g0UTQxZjlBT1F4TmRjOF9XQ19lZXFpR0FZN2xBWUxoay1McjZHbHNFYzg2Uk9JdHJXUk0zSlJNV1BrdFB2ZnZxZ3FjQTN1ZkFRcEUycDh1Q2xkQnU4bGJPcHZWdEk5ZS04NmpZSllPcDRK?oc=5",
-     "tarih": "2026-12-06",
-     "baslik_tr": "Özel Hastane Hekimlerinin Sorunları ve Güvenceli Çalışma Ele Alındı",
-     "ozet": "Özel hastane hekimlerinin hak kayıpları ve güvenceli çalışma koşulları düzenlenen çalıştayda değerlendirildi.",
-     "ilgi": 1
+     "kaynak": "WinAlly",
+     "baslik": "TTB’nin Açtığı Özel Hastaneler Yönetmeliği Davasında Danıştay İDDK İtirazları Karara Bağladı",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT2lNU05Vc1lTMF82cjItbnBjVVdGX0FxMUdhamJJR1BDS1FuM2UzYnFrcDVNY2N6dHpEM0VwRXhTRkQtVG1PT3hyVXdTd1UwbnliQ2tndDAtblRTN09XUW8wcWFyTDZiOTVVQUN4X01WdmtoNkNnQU9OTXlCbVE0NFBQeU1wS2RZenNKM1NmV29rZUMxRzdVeTlmdEpXMFpjUDgxdFMycGRXLXd2bGd2X3FqdDYyZzQ?oc=5",
+     "tarih": "2026-12-11",
+     "baslik_tr": "Danıştay İDDK Özel Hastaneler Yönetmeliği Davasını Karara Bağladı",
+     "ozet": "TTB'nin açtığı Özel Hastaneler Yönetmeliği davasında Danıştay İDDK itirazlara ilişkin kararını verdi.",
+     "ilgi": 2
+    },
+    {
+     "kaynak": "Kanal B Zonguldak",
+     "baslik": "Başkent Üniversitesi Genel Cerrahi Eğitimine \"Tam\" Akreditasyon",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObjFYZ09mSmZaQzNtWEJ3RGVCS3VwTEllclZLTXppS0ZrNmZWT0ZVVW93RzE0Vk9tVG55eTQybXpaQjE3OUlScHJzdWp5NndqbDZwd0ZVWGMyd1RiOG8yU2RrRFRVRjJIeWt6a3JDX1JkWUhsWDlPLVNMdy1qdFg2NHc1Qkh0by1XX04yZHhSMi1wdzlWSnBwOXJqUDI?oc=5",
+     "tarih": "2026-12-11",
+     "baslik_tr": "Başkent Üniversitesi Genel Cerrahi Eğitimine Tam Akreditasyon",
+     "ozet": "Başkent Üniversitesi Genel Cerrahi uzmanlık eğitimi tam akreditasyon almaya hak kazandı.",
+     "ilgi": 2
     }
    ]
   },
   "rct": {
    "ad": "🧪 Yeni RCT'ler",
-   "aday": 35,
+   "aday": 29,
    "ogeler": [
     {
      "kaynak": "ClinicalTrials.gov",
-     "baslik": "Direct Visualization ERAT Versus Laparoscopic Appendectomy in Children With Acute Uncomplicated Appendicitis",
-     "url": "https://clinicaltrials.gov/study/NCT07981181",
-     "tarih": "2026-12-08",
-     "baslik_tr": "Komplike Olmayan Akut Apandisitte ERAT ile Laparoskopik Apendektominin Karşılaştırılması",
-     "ozet": "Komplike olmayan akut apandisit tanılı 5-17 yaş arası 280 çocuk hastada, direkt vizüalizasyonlu endoskopik retrograd apandisit tedavisi (ERAT) ile laparoskopik apendektomi karşılaştırılmaktadır.",
+     "baslik": "Shunt Embolization Versus Standard Medical Therapy to Prevent Recurrent Overt Hepatic Encephalopathy (PROMISE)",
+     "url": "https://clinicaltrials.gov/study/NCT07988578",
+     "tarih": "2026-12-11",
+     "baslik_tr": "Rekürren Hepatik Ensefalopatide Şant Embolizasyonu ve Tıbbi Tedavi Karşılaştırması",
+     "ozet": "Karaciğer sirozu ve büyük spontan portosistemik şantı olan 90 hastada şant embolizasyonu ile laktüloz ağırlıklı standart tıbbi tedavi karşılaştırılmaktadır.",
      "ilgi": 2,
-     "sayi_uyarisi": [
-      "17"
-     ],
-     "nct": "NCT07981181",
-     "n": 280,
-     "ulke": "China",
-     "sponsor": "Changhai Hospital"
-    },
-    {
-     "kaynak": "ClinicalTrials.gov",
-     "baslik": "A Study of Robotic Surgery With Transrectal Specimen Extraction (NOSES Type VIII-B) Versus Conventional Robot-Assisted Surgery for Right-Sided Colon Cancer",
-     "url": "https://clinicaltrials.gov/study/NCT07979894",
-     "tarih": "2026-12-08",
-     "baslik_tr": "Sağ Kolon Kanserinde Transrektal Spesimen Çıkarımlı Robotik Cerrahi ve Konvansiyonel Yöntem",
-     "ozet": "Sağ kolon kanserli 132 hastada transrektal spesimen ekstraksiyonlu robotik sağ hemikolektomi (NOSES Tip VIII-B) ile konvansiyonel transabdominal ekstraksiyonlu robotik cerrahi karşılaştırılmaktadır.",
-     "ilgi": 2,
-     "nct": "NCT07979894",
-     "n": 132,
-     "ulke": "China",
-     "sponsor": "Nanchang University"
-    },
-    {
-     "kaynak": "ClinicalTrials.gov",
-     "baslik": "eTEP vs TAPP for Inguinal Hernia Repair",
-     "url": "https://clinicaltrials.gov/study/NCT07978685",
-     "tarih": "2026-12-07",
-     "baslik_tr": "Primer İnguinal Herni Onarımında eTEP ve TAPP Tekniklerinin Karşılaştırılması",
-     "ozet": "Primer inguinal herni nedeniyle elektif cerrahi planlanan 118 erişkin hastada, eTEP ve TAPP tekniklerinin erken ve kronik ağrı ile cerrahi komplikasyonlar üzerindeki etkileri karşılaştırılmaktadır.",
-     "ilgi": 2,
-     "nct": "NCT07978685",
-     "n": 118,
-     "ulke": "Russia",
-     "sponsor": "Pirogov Russian National Research Medical University"
-    },
-    {
-     "kaynak": "ClinicalTrials.gov",
-     "baslik": "Pyloric Dilation During Robot-Assisted Esophagectomy",
-     "url": "https://clinicaltrials.gov/study/NCT07974356",
-     "tarih": "2026-12-04",
-     "baslik_tr": "Robotik Özofajektomide İntraoperatif Endoskopik Pilorik Balon Dilatasyonu",
-     "ozet": "Alt özofagus veya gastroözofageal bileşke kanseri nedeniyle robotik parsiyel özofajektomi planlanan 30 hastada, intraoperatif pilorik balon dilatasyonunun mide boşalımına etkisi incelenmektedir.",
-     "ilgi": 2,
-     "nct": "NCT07974356",
-     "n": 30,
-     "ulke": "Spain",
-     "sponsor": "Institut d'Investigació Biomèdica de Girona Dr. Josep Trueta"
-    },
-    {
-     "kaynak": "ClinicalTrials.gov",
-     "baslik": "Intraoperative Fascial Traction or Standard Repair for Large Midline Hernias",
-     "url": "https://clinicaltrials.gov/study/NCT07977333",
-     "tarih": "2026-12-04",
-     "baslik_tr": "Büyük Orta Hat Hernilerinde İntraoperatif Fasyal Traksiyon ve Standart Onarım Karşılaştırması",
-     "ozet": "Büyük orta hat insizyonel hernisi olan 36 hastada intraoperatif fasyal traksiyon yöntemi ile standart cerrahi onarım tekniği karşılaştırılmaktadır.",
-     "ilgi": 2,
-     "nct": "NCT07977333",
-     "n": 36,
-     "ulke": "Canada",
-     "sponsor": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's"
-    },
-    {
-     "kaynak": "ClinicalTrials.gov",
-     "baslik": "Long-term Outcomes of Laparoscoipc Complete Mesocolic Excision Versus Standard Laparoscopic Surgery for Right Colon Cancer",
-     "url": "https://clinicaltrials.gov/study/NCT07975097",
-     "tarih": "2026-12-04",
-     "baslik_tr": "Sağ Kolon Kanserinde Laparoskopik Tam Mezokolik Eksizyon ve Konvansiyonel Cerrahi Karşılaştırması",
-     "ozet": "Non-metastatik sağ kolon kanserli 165 hastada laparoskopik tam mezokolik eksizyon (CME) ile geleneksel D2 laparoskopik sağ hemikolektominin uzun dönem onkolojik sonuçları karşılaştırılmaktadır.",
-     "ilgi": 2,
-     "nct": "NCT07975097",
-     "n": 165,
+     "nct": "NCT07988578",
+     "n": 90,
      "ulke": "",
-     "sponsor": "Azienda Ospedaliera Universitaria Policlinico \"G. Martino\""
+     "sponsor": "Air Force Military Medical University, China"
     },
     {
      "kaynak": "ClinicalTrials.gov",
-     "baslik": "Magnetic-assisted Colorectal ESD RCT",
-     "url": "https://clinicaltrials.gov/study/NCT07974226",
-     "tarih": "2026-12-04",
-     "baslik_tr": "Kolorektal Lezyonlarda Manyetik Destekli Endoskopik Submukozal Diseksiyon",
-     "ozet": "Kolorektal mukozal neoplazisi olan 144 hastada manyetik karşı-traksiyon sistemi destekli endoskopik submukozal diseksiyon (ESD) ile standart ESD tekniği karşılaştırılmaktadır.",
+     "baslik": "The Role of Drains in Prepectoral Breast Reconstruction",
+     "url": "https://clinicaltrials.gov/study/NCT07990229",
+     "tarih": "2026-12-11",
+     "baslik_tr": "Prepektoral Meme Rekonstrüksiyonunda Dren Kullanımının Seroma Gelişimine Etkisi",
+     "ozet": "İki taraflı mastektomi ve eş zamanlı prepektoral implant rekonstrüksiyonu yapılan 44 hastada dren konulan meme ile konulmayan meme seroma ve komplikasyonlar açısından karşılaştırılmaktadır.",
      "ilgi": 2,
-     "nct": "NCT07974226",
-     "n": 144,
-     "ulke": "Hong Kong",
-     "sponsor": "Chinese University of Hong Kong"
+     "nct": "NCT07990229",
+     "n": 44,
+     "ulke": "Sweden",
+     "sponsor": "Stina Rittri"
     },
     {
      "kaynak": "ClinicalTrials.gov",
-     "baslik": "Effect of Preoperative Carbohydrate Drinks on Blood Glucose in Patients With Diabetes Undergoing Pancreatoduodenectomy",
-     "url": "https://clinicaltrials.gov/study/NCT07986784",
-     "tarih": "2026-12-10",
-     "baslik_tr": "Pankreatikoduodenektomi Öncesi Diyabetli Hastalarda Karbonhidrat İçeceğinin Kan Şekerine Etkisi",
-     "ozet": "Pankreatikoduodenektomi geçirecek tip 2 diyabetli periampuller tümörlü 104 hastada, ameliyat öncesi karbonhidrat yüklemesi ile kontrol (plasebo) grubunun glisemik kontrolü karşılaştırılmaktadır.",
+     "baslik": "Immediate and Educational Effects of Artificial Intelligence on Colorectal Lesion Detection by Physicians in Training",
+     "url": "https://clinicaltrials.gov/study/NCT07999849",
+     "tarih": "2026-12-17",
+     "baslik_tr": "Kolorektal Cerrahi Asistanlarında Yapay Zeka Destekli Kolonoskopi Eğitimi",
+     "ozet": "Kolorektal cerrahi asistanlarının yaptığı kolonoskopilerde yapay zeka destekli lezyon tespit sistemlerinin 100 hastadaki tanısal ve eğitici etkileri değerlendirilmektedir.",
      "ilgi": 1,
-     "nct": "NCT07986784",
-     "n": 104,
-     "ulke": "South Korea",
-     "sponsor": "Seoul National University Hospital"
+     "nct": "NCT07999849",
+     "n": 100,
+     "ulke": "Brazil",
+     "sponsor": "Instituto do Cancer do Estado de São Paulo"
     },
     {
      "kaynak": "ClinicalTrials.gov",
-     "baslik": "Personalized Diet and Dietitian Follow-up for Weight Change After Laparoscopic Cholecystectomy",
-     "url": "https://clinicaltrials.gov/study/NCT07984704",
-     "tarih": "2026-12-10",
-     "baslik_tr": "Laparoskopik Kolesistektomi Sonrası Kilo Artışında Bireyselleştirilmiş Diyetisyen Takibi",
-     "ozet": "Laparoskopik kolesistektomi planlanan 152 semptomatik hastada bireyselleştirilmiş diyetisyen takibi ile standart yazılı diyet listesinin kilo değişimine etkisi karşılaştırılmaktadır.",
+     "baslik": "Effect of Fluctuating Sound Stimulation on Postoperative Delirium in Elderly Patients Undergoing Major Abdominal",
+     "url": "https://clinicaltrials.gov/study/NCT07999628",
+     "tarih": "2026-12-17",
+     "baslik_tr": "Majör Abdominal Cerrahi Sonrası Deliriyumu Önlemede Ses Stimülasyonunun Etkisi",
+     "ozet": "Genel anestezi altında majör abdominal cerrahi geçiren 60-80 yaş arası 400 hastada dalgalı ses stimülasyonunun postoperatif deliryumu azaltmadaki etkisi araştırılmaktadır.",
      "ilgi": 1,
-     "nct": "NCT07984704",
-     "n": 152,
+     "nct": "NCT07999628",
+     "n": 400,
+     "ulke": "",
+     "sponsor": "The Second Affiliated Hospital of Chongqing Medical University"
+    },
+    {
+     "kaynak": "ClinicalTrials.gov",
+     "baslik": "Thread-Embedding Acupuncture for Bowel Function Recovery After Laparoscopic Colorectal Cancer Surgery",
+     "url": "https://clinicaltrials.gov/study/NCT07999745",
+     "tarih": "2026-12-17",
+     "baslik_tr": "Laparoskopik Kolorektal Kanser Cerrahisi Sonrası Bağırsak Fonksiyonlarında İp Gömme Akupunktur",
+     "ozet": "Laparoskopik kolorektal kanser cerrahisi geçiren 78 hastada, ameliyat sonrası bağırsak fonksiyonlarının iyileşmesinde emilebilir PDO ip gömme akupunktur yöntemi ile sham uygulama karşılaştırılmaktadır.",
+     "ilgi": 1,
+     "nct": "NCT07999745",
+     "n": 78,
+     "ulke": "Vietnam",
+     "sponsor": "University of Medicine and Pharmacy at Ho Chi Minh City"
+    },
+    {
+     "kaynak": "ClinicalTrials.gov",
+     "baslik": "Effects of Nursing Interventions on Caregivers of Children With Enterostomies and Stoma Complications",
+     "url": "https://clinicaltrials.gov/study/NCT07996807",
+     "tarih": "2026-12-16",
+     "baslik_tr": "Enterostomili Çocukların Bakım Verenlerine Yönelik Hemşirelik Müdahalelerinin Etkisi",
+     "ozet": "Enterostomi açılan 0-6 yaş arası çocukların 40 birinci derece bakım vereninde yapılandırılmış hemşirelik eğitiminin stoma komplikasyonları ve bakım becerileri üzerindeki etkisi değerlendirilmektedir.",
+     "ilgi": 1,
+     "nct": "NCT07996807",
+     "n": 40,
      "ulke": "Turkey (Türkiye)",
-     "sponsor": "Tobb University of Economics and Technology"
+     "sponsor": "Karadeniz Technical University"
     },
     {
      "kaynak": "ClinicalTrials.gov",
-     "baslik": "Couple-Based Dyadic Coping Intervention for Ostomy Adjustment in Patients With Colorectal Cancer",
-     "url": "https://clinicaltrials.gov/study/NCT07985614",
-     "tarih": "2026-12-10",
-     "baslik_tr": "Kolorektal Kanserli Hastalarda Stoma Adaptasyonu İçin Çift Odaklı Başa Çıkma Müdahalesi",
-     "ozet": "Kolorektal kanser cerrahisi sonrası stoma açılan 52 hastada çift odaklı başa çıkma müdahalesinin stoma adaptasyonu üzerindeki etkisi değerlendirilmektedir.",
+     "baslik": "The Effect of Hot Compress With Rhubarb and Mirabilite on Postoperative Recovery From Complicated Appendicitis",
+     "url": "https://clinicaltrials.gov/study/NCT07994285",
+     "tarih": "2026-12-15",
+     "baslik_tr": "Komplike Apandisit Sonrası Sıcak Kompres Müdahalesinin Postoperatif İyileşmeye Etkisi",
+     "ozet": "Komplike apandisit cerrahisi geçiren 261 hastada Çin tıbbı içerikli sıcak kompres uygulamasının postoperatif gastrointestinal disfonksiyon ve iyileşme üzerine etkisi incelenmektedir.",
      "ilgi": 1,
-     "nct": "NCT07985614",
-     "n": 52,
-     "ulke": "",
-     "sponsor": "Xue Yan"
+     "nct": "NCT07994285",
+     "n": 261,
+     "ulke": "China",
+     "sponsor": "Nanchong Central Hospital"
+    },
+    {
+     "kaynak": "ClinicalTrials.gov",
+     "baslik": "Active Postoperative Follow-up With Remote Support After Bariatric Surgery in Patients With Different Treatment Adherence",
+     "url": "https://clinicaltrials.gov/study/NCT07988656",
+     "tarih": "2026-12-11",
+     "baslik_tr": "Bariatrik Cerrahi Sonrası Otomatik Uzaktan Takip Desteğinin Etkisi",
+     "ozet": "Bariatrik cerrahi geçiren 307 hastada otomatik uzaktan takip desteğinin hastaların postoperatif kontrol muayenelerine katılım oranlarına etkisi değerlendirilmektedir.",
+     "ilgi": 1,
+     "nct": "NCT07988656",
+     "n": 307,
+     "ulke": "Russia",
+     "sponsor": "Nijznevartovsk County Clinical Hospital"
     }
    ]
   }
@@ -345,10 +356,11 @@
  "hatalar": [],
  "ana_model": "gemini-flash-latest",
  "model_kullanimi": {
-  "gemini-flash-latest": 10,
-  "gemini-3.7-flash": 1
+  "gemini-flash-latest": 1,
+  "gemini-3.6-flash": 10
  },
  "model_notlari": [
-  "gemini-flash-latest: yoğun"
+  "gemini-flash-latest: günlük kota dolu",
+  "gemini-3.7-flash: günlük kota dolu"
  ]
 }
