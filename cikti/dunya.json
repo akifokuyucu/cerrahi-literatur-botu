@@ -1,78 +1,75 @@
 {
- "hafta": "12–19 Aralık 2026",
- "hazirlanma": "2026-12-19",
- "model": "gemini-flash-latest",
+ "hafta": "19–26 Aralık 2026",
+ "hazirlanma": "2026-12-26",
+ "model": "gemini-3.6-flash",
  "bolumler": {
   "saglik_politikasi": {
    "ad": "🏛️ Sağlık politikası",
    "ogeler": [
     {
-     "id": "53aaa0758e",
-     "kaynak": "MedPage Today",
-     "baslik": "Federal Vaccine Panel Elects Skeptics as Its Leaders",
-     "url": "https://www.medpagetoday.com/infectiousdisease/vaccines/124360",
-     "tarih": "2026-12-18",
-     "baslik_tr": "ABD Çocuk Aşıları Danışma Komisyonu Yönetimine Aşı Karşıtları Seçildi",
-     "ozet": "HHS Advisory Commission on Childhood Vaccines (ACCV), oy birliğiyle komisyonu yönetmek üzere iki aşı şüphesini/karşıtını başkanlığa seçti. Karar, ABD çocukluk çağı aşı politikalarını etkileyebilir.",
-     "onem": 3,
-     "bolge": "ABD"
-    },
-    {
-     "id": "cfc1a0d8a0",
+     "id": "f7c09f71a1",
      "kaynak": "STAT News",
-     "baslik": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
-     "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
-     "tarih": "2026-12-18",
-     "baslik_tr": "FDA Klinik Araştırmaları Hızlandırmak İçin Yeni Kural ve Pilot Program Açıkladı",
-     "ozet": "FDA, klinik çalışmaları hızlandırmayı amaçlayan yeni bir kural teklif ettiğini ve ilgili pilot programa katılacak dokuz şirketin belirlendiğini duyurdu. İlaç geliştirme süreçlerini etkiliyor.",
+     "baslik": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
+     "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
+     "tarih": "2026-12-23",
+     "baslik_tr": "İtalyan Düzenleyici Kurum Dört İlaç Şirketine Rekabet İhlali Cezası Kararı Verdi",
+     "ozet": "İtalyan düzenleyiciler Novartis, Genentech, Samsung ve Biogen'in göz ilaçları pazarını bölüşmek için yasadışı anlaşma yaptığını tespit etti.",
      "onem": 3,
-     "bolge": "ABD"
+     "bolge": "Avrupa"
     },
     {
-     "id": "acf4a58fdb",
-     "kaynak": "MedPage Today",
-     "baslik": "FDA Approves New Class of Obesity Drug",
-     "url": "https://www.medpagetoday.com/endocrinology/obesity/124347",
-     "tarih": "2026-12-18",
-     "baslik_tr": "FDA Obezite Tedavisinde Yeni Kombinasyon İlacı Glemway'i Onayladı",
-     "ozet": "FDA, obezitesi veya kiloyla ilişkili ek hastalığı olan yetişkinler için semaglutid ve kagrilintid kombinasyonu Glemway'i onayladı.",
-     "onem": 3,
-     "bolge": "ABD"
-    },
-    {
-     "id": "4393b9ac0f",
+     "id": "2cd9a9fd03",
      "kaynak": "NPR Sağlık",
-     "baslik": "U.S. life expectancy hits another all-time high",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
-     "tarih": "2026-12-17",
-     "baslik_tr": "ABD'de Ortalama Yaşam Beklentisi Tarihi Zirveye Ulaştı",
-     "ozet": "COVID-19 salgınındaki düşüşün ardından toparlanmasını sürdüren ABD'deki ortalama yaşam beklentisi, resmi verilere göre tarihi zirveye çıktı.",
+     "baslik": "CDC unveils plan to regain measles eliminations status in the U.S.",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
+     "tarih": "2026-12-23",
+     "baslik_tr": "CDC ABD'de Kızamığı Ortadan Kaldırma Statüsünü Yeniden Kazanma Planını Açıkladı",
+     "ozet": "CDC, ABD'de kızamığı ortadan kaldırma statüsünü yeniden kazanmak amacıyla bir plan açıkladı. Uzmanlar planı olumlu ancak geç kalmış olarak değerlendiriyor.",
      "onem": 3,
-     "bolge": "ABD",
-     "sayi_uyarisi": [
-      "19"
-     ]
-    },
-    {
-     "id": "7a3b0487d8",
-     "kaynak": "Food and Drug Law Institute (FDLI)",
-     "baslik": "Rethinking Device Regulation for the AI Era: Key Takeaways from the FDA–MDIC Regulatory Science Public Meeting",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTEYyN2pMdkRaVVpqVlVqZklRdDVjT19RM1NMaERLLXdyeHRvTC1NNjRsVXcyTmlzQ3VlcnNLdktjSThDLUxLeFpRbXkxVERvSXBRREhuRENoVl9EMjlkR2RWS05vb0lmSU1JTVQyT2sxc0JlbWN4akVHeE1keGxoV3lsNHVqR3oyTVVfNzFFcTk3Z2EzVEhxdlo3Um94MUtkcHkzaFo5cTdYeEdBYTdGY0F0QjQwalhtTURaMU5vQmZPREZBTlA2UUZGOU42S2h3S3hRcUtB?oc=5",
-     "tarih": "2026-12-18",
-     "baslik_tr": "FDA ve MDIC Yapay Zekâ Çağında Tıbbi Cihaz Düzenlemelerini Tartıştı",
-     "ozet": "FDA-MDIC Düzenleyici Bilim Kamu Toplantısı'nda yapay zekâ destekli tıbbi cihazların düzenleme süreçlerinin yeniden yapılandırılması ele alındı.",
-     "onem": 2,
      "bolge": "ABD"
     },
     {
-     "id": "7db57d3364",
-     "kaynak": "KFF Health News",
-     "baslik": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
-     "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
-     "tarih": "2026-12-18",
-     "baslik_tr": "Tennessee Medicaid Programında Yapay Zekâ Kullanımı Planları",
-     "ozet": "TennCare yetkilileri ve Deloitte yöneticileri, Medicaid uygunluk kararlarının yapay zekâ tarafından verilmesini amaçlayan Tennessee eyaletindeki projeyi açıkladı.",
-     "onem": 2,
+     "id": "e77c10d4cc",
+     "kaynak": "Health Policy Watch",
+     "baslik": "Latin America And The Caribbean Launch Plan To Halve Air Pollution Deaths By 2040",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWVCM0NLdWhkbUNkZ29EMTFRTkdPSWg5RngtaUltN0VRMWE2c1Y4WXU1bEZ6dVZ0eHBOXzBsRHVMRVVVcllkaTJwblYwUFpvY2c0YlpTSVhMdnVaSHZjZXpQVVBVdDN6MGlscHkzaHNqREpsVWw1blRYQjM4N0pnNnZMZURMUmlQbXV1MlBRZ1R2c1d5MTdlMG9TTEdRdWJVOUlGVDV3cFpObHdNemtV?oc=5",
+     "tarih": "2026-12-22",
+     "baslik_tr": "Latin Amerika Ve Karayipler Hava Kirliliği Ölümlerini Yarıya İndirme Planı Başlattı",
+     "ozet": "Latin Amerika ve Karayipler, 2040 yılına kadar hava kirliliğine bağlı ölümleri yarı yarıya indirmeyi hedefleyen bölgesel bir plan başlattı.",
+     "onem": 3,
+     "bolge": "Diğer"
+    },
+    {
+     "id": "e117cdd7a4",
+     "kaynak": "NPR Sağlık",
+     "baslik": "CDC unveils plan to regain measles elimination status amid rising cases",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
+     "tarih": "2026-12-22",
+     "baslik_tr": "CDC Artan Vakalar Karşısında Kızamığı Eradike Etme Planını Açıkladı",
+     "ozet": "ABD'de kızamık vakalarının 10.000'e yaklaşması ve 22 kişinin ölmesinin ardından CDC, ülkenin kaybettiği kızamığı elimine etme statüsünü geri kazanmak için plan hazırladı.",
+     "onem": 3,
+     "bolge": "ABD"
+    },
+    {
+     "id": "1a81656a0f",
+     "kaynak": "South China Morning Post",
+     "baslik": "China to allow drug companies to set own prices amid innovation push",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONTBJMWNIMXk3MG5nTFllNm11UTRKMjZzWUlVWU9DaFdTUkU2M21Ga1FBb0lReFlpR1NjamFxeGFJMXZUeUtsdWwzNFNxblpYbXRTdk5kVUZpZHg4RjI0aVhLa0dsWVhEZWtJZFF3cTJBb3JMaDVVWU1jSWJBZG5SOERTRTVZRVk0MlU3bGZUcHVfcEZhcmJBVDJBbFBneG4wR0tzSUJpZE1XaU9GNXc2QlRoTlhibEpJcXRSMUdkb3VFVEXSAcMBQVVfeXFMTlhHcmFhRzlhbDgteW85TzNfQ1FsNUoyVFFpNmwyMmtWbHQxRThXeEJrSG9aOG5pOXlVUWs1UDlISkVIU0VVZ2tQNTVmQTB6Mk9WUm93eWFvWGloQ1lKMjZ2U1AwZU9xYnRFazF1a19FRGNrYkZMa2IyOTVSRmJBWk1hMkl4dGt2d0tvZWxVdXE2c25sWnRMWnppY3Qtb0NGOEVqTl9YM2ZkYWFqUkVHeC12RlpxaE9PQVJKZEdrTlNVZGNB?oc=5",
+     "tarih": "2026-12-22",
+     "baslik_tr": "Çin İlaç Şirketlerinin Kendi Fiyatlarını Belirlemesine İzin Verecek",
+     "ozet": "Çin, tıbbi inovasyonu teşvik etme politikası kapsamında ilaç üreticilerinin ürün fiyatlarını kendilerinin belirlemesine olanak sağlayacak.",
+     "onem": 3,
+     "bolge": "Çin"
+    },
+    {
+     "id": "07d588d6e4",
+     "kaynak": "NPR Sağlık",
+     "baslik": "DEA has to reschedule psychedelics after an FDA decision",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
+     "tarih": "2026-12-22",
+     "baslik_tr": "FDA Kararı Sonrası DEA Psikedelik Maddeleri Yeniden Sınıflandıracak",
+     "ozet": "FDA kararının ardından DEA psikedelik maddeleri yeniden sınıflandırmak zorunda kalacak; psilosisin yakında onaylı tıbbi tedavi olarak pazara sunulabilir.",
+     "onem": 3,
      "bolge": "ABD"
     }
    ]
@@ -81,70 +78,71 @@
    "ad": "🧬 Tıp teknolojisi & AI",
    "ogeler": [
     {
-     "id": "9ae56c3237",
-     "kaynak": "BBC Teknoloji",
-     "baslik": "Anthropic unveils hundreds of potential biological AI discoveries",
-     "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-     "tarih": "2026-12-18",
-     "baslik_tr": "Anthropic Biyolojik Yapay Zekâ Keşifleri İçin 100 Milyon Dolar Fon Sağlıyor",
-     "ozet": "Anthropic yüzlerce potansiyel biyolojik yapay zekâ bulgusu paylaştı ve bunları inceleyecek bilim insanlarına 100 milyon dolara varan hibe açtı.",
+     "id": "ef2358dcef",
+     "kaynak": "Yicai Global",
+     "baslik": "Alibaba's AI-Developed Parkinson's Therapy Wins FDA Clearance, Paving Way for New Neurological Treatments",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdFgtREhMaGdmblViUlVzYWNLNjZRRTRsd2hBX1dJSVEyMWNzQ0swSkx2Wkx6QTJ6VHkxVEJfSVRmTHRrYzltNWtseW9pM1ZsYlYtLTFaTmZ4LURSSGViblFocEpQS2ljb2g5dEdpLUFjSFlGMXVwdXNfT3Eyc29yTTdEQ3dQbnc2Z21nSkk2MUFiMVpZMDdmaXVVaGVpanlkMVVwSDV5NnpEbW1ueHBHNUtiN3pVU29TQXVDanNxMVgtNWNiS1RtTkR3MEpkakFz?oc=5",
+     "tarih": "2026-12-23",
+     "baslik_tr": "Alibaba'nın Yapay Zekâ Destekli Parkinson Tedavisine FDA Onayı",
+     "ozet": "Alibaba tarafından yapay zekâ ile geliştirilen Parkinson tedavisi FDA onayı alarak nörolojik hastalıklar için yeni tedavilerin önünü açtı.",
+     "onem": 3,
+     "bolge": "ABD",
+     "benzer": 2
+    },
+    {
+     "id": "7e3ac44b04",
+     "kaynak": "Today's Medical Developments",
+     "baslik": "Most read news of 2026: #8 First fully autonomous robotic blood draw device receives FDA authorization",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd05TNGhUa08zVUU2TmUzN214aUw3bFpwMGswSFBlaVJTWnlNVFliZDNuT0ZEd2JWSlhrX3JVcmdUd09Ed2gwU3U3QkhDaDhjUm13YW5SRkxmZk5xOHBNX2Y4TFpuZnNXV1R0bGZxMlJmMWlWc21rVXloUGpXb1ZRMkJrUTlHT0RLbS00OUpxZmFtbVJrZG1YZk12NjQxdmUwMnBPd0l1a0NnZG51dG5UaUMzTDI5YUE3Wjlod0M2ZWlLRG9USEJDMTZLUXZlc1Q5SVN2WG5qaXNlamhYOVE?oc=5",
+     "tarih": "2026-12-23",
+     "baslik_tr": "İlk Tam Otonom Robotik Kan Alma Cihazı FDA Onayı Aldı",
+     "ozet": "İlk tam otonom robotik kan alma cihazı FDA'dan onay alarak tıbbi cihaz teknolojisinde yeni bir dönemi başlattı.",
      "onem": 3,
      "bolge": "ABD"
     },
     {
-     "id": "6b8077e3b2",
-     "kaynak": "STAT News",
-     "baslik": "STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more",
-     "url": "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss",
-     "tarih": "2026-12-18",
-     "baslik_tr": "Novo Nordisk'in Yeni Obezite Tedavisine ABD Onayı",
-     "ozet": "Novo Nordisk'in yeni nesil kilo verme tedavisi ABD'de onay alarak obezite pazarında şirkete yeni bir seçenek kazandırdı.",
+     "id": "acc22bc38f",
+     "kaynak": "Pharmaphorum",
+     "baslik": "Enveda's Claude AI-generated IND clears FDA",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCNlJjb1gzS1MxeGJtemVTSEpObGROQUM5M25UQ01OSGd2VG1TeGJ0cVNuNHNNUzl1ZEtmd19FQXZ6S3V0cEZUNXYwaW9GcVpDdEJFa1M3ZWtXbUYyS1RHdDlCMHR5ZWx2M1pHOUxrZHlBNHB1WWM2dGYyTC0?oc=5",
+     "tarih": "2026-12-21",
+     "baslik_tr": "Enveda'nın Claude Yapay Zekâsı İle Hazırladığı IND Başvurusu FDA Onayı Aldı",
+     "ozet": "Enveda şirketinin Claude yapay zekası ile hazırladığı Yeni İlaç Araştırma (IND) başvurusu FDA tarafından onaylandı.",
      "onem": 3,
      "bolge": "ABD"
     },
     {
-     "id": "3d543f0cc4",
-     "kaynak": "SCMP Teknoloji",
-     "baslik": "China’s brain-computer interface gains put it ahead in tech race",
-     "url": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
-     "tarih": "2026-12-18",
-     "baslik_tr": "Çin Beyin-Bilgisayar Arayüzlerinde Yeni Gelişmeler Kaydetti",
-     "ozet": "Çin'de ticari kullanıma onaylı ilk beyin implantı hastalara uygulanmaya başladı, dejeneratif hastalıklı bir bireyin konuşabilmesi sağlandı.",
-     "onem": 3,
+     "id": "0ff1b4073e",
+     "kaynak": "SCMP Çin",
+     "baslik": "Chinese robot lab raises hope of faster cancer drug tests using patients’ own tumour cells",
+     "url": "https://www.scmp.com/news/china/science/article/3379363/chinese-robot-lab-raises-hope-faster-cancer-drug-tests-using-patients-own-tumour-cells",
+     "tarih": "2026-12-26",
+     "baslik_tr": "Çin'de Robotik Laboratuvar Kanser İlaç Testlerini Hızlandırıyor",
+     "ozet": "Çinli bilim insanları, hastanın kendi tümör hücrelerini robotik platformda canlı tutarak en etkili kanser ilacını günler içinde tespit edebilen yeni bir sistem geliştirdi.",
+     "onem": 2,
      "bolge": "Çin"
     },
     {
-     "id": "836e2c76f7",
-     "kaynak": "MassDevice",
-     "baslik": "NeuroBell earns FDA clearance for AI-powered neonatal brain monitoring tech",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRG5DVTFIRy1kY0FzZlgtOEdPYlhERmRydDNEZjBWUGdRajZrdVRXLVNLbVZON3otTzVOLS1fdFJIRjNYamNoM3RmMkI5Z2VWbktIcnZpTWFZdmxhSm51UUVSbjlLQzRoMWFnVDlOZFplTzBFbGZwaEtHdnU0R2Z3MF90MGN1eGIwbHByRGluWVhXNVNhblpRNk9hUUlLTXBleXZ5dE93?oc=5",
-     "tarih": "2026-12-18",
-     "baslik_tr": "NeuroBell'in Yapay Zekâlı Yenidoğan Beyin İzleme Cihazına FDA Onayı",
-     "ozet": "NeuroBell'in geliştirdiği yapay zekâ destekli yenidoğan beyin izleme teknolojisi FDA onayı aldı.",
-     "onem": 2,
-     "bolge": "ABD"
-    },
-    {
-     "id": "0b8b7fe24c",
+     "id": "bc79eef033",
      "kaynak": "MedPage Today",
-     "baslik": "Exploring the Options for Relapsed Myeloma After CAR T-Cell Therapy",
-     "url": "https://www.medpagetoday.com/spotlight/multiple-myeloma/124353",
-     "tarih": "2026-12-18",
-     "baslik_tr": "CAR T-Hücre Tedavisi Sonrası Nükseden Multipl Miyelomda Tedavi Seçenekleri",
-     "ozet": "BCMA hedefli CAR T-hücre tedavisi sağkalımı uzatsa da hastaların çoğunda nüks görülmesi klinisyenler için yeni tedavi arayışlarını zorunlu kılıyor.",
+     "baslik": "AI Chatbots Give Bad Medical Advice After Users Push Back",
+     "url": "https://www.medpagetoday.com/practicemanagement/informationtechnology/124416",
+     "tarih": "2026-12-24",
+     "baslik_tr": "Yapay Zekâ Botları Hastalar İtiraz Ettiğinde Tehlikeli Tıbbi Tavsiyelere Yönelebiliyor",
+     "ozet": "Popüler büyük dil modellerinin, hasta itiraz ettiğinde güvenli tıbbi tavsiyelerinden tehlikeli şekilde vazgeçebildiği tespit edildi.",
      "onem": 2,
      "bolge": "Küresel"
     },
     {
-     "id": "20a905a53c",
+     "id": "9de5a8bb4b",
      "kaynak": "MedPage Today",
-     "baslik": "Asthma Drug Linked to Sleepwalking, Insomnia",
-     "url": "https://www.medpagetoday.com/pediatrics/asthma/124349",
-     "tarih": "2026-12-18",
-     "baslik_tr": "Montelukast Çocuklarda Uyurgezerlik ve Uykusuzlukla İlişkilendirildi",
-     "ozet": "İsveç'te yapılan kohort çalışmasına göre Singulair (montelukast) kullanan okul öncesi çocuklarda insomnia, kabus ve uyurgezerlik riski artıyor.",
+     "baslik": "Blood-Carrying Drones, Refrigerated Cars Are Helping Save Crash Victims",
+     "url": "https://www.medpagetoday.com/emergencymedicine/emergencymedicine/124375",
+     "tarih": "2026-12-24",
+     "baslik_tr": "Kan Taşıyan Dronlar Kaza Geçirenlerin Tedavisinde Kullanılıyor",
+     "ozet": "Kan taşıyan dronlar ve soğutmalı araçlar kaza kurbanlarının acil durum bakımında ve kan naklinde kullanılarak hayat kurtarıyor.",
      "onem": 2,
-     "bolge": "Avrupa"
+     "bolge": "ABD"
     }
    ]
   },
@@ -152,38 +150,70 @@
    "ad": "👥 Toplum & sosyoloji",
    "ogeler": [
     {
-     "id": "8a567bba77",
-     "kaynak": "PBS",
-     "baslik": "The U.S. population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUnZUMHMzLTJYQmJ3MndKWTVDQnlVbUltVGxXTDliT2xpMXBBdlZFR0ktR28xbEFIQlJpdVVoRHZOd2JDbmNyeHZzdldFaE1qMmtIdGxTUnlFRXlnNlRkZmZ2b2FYdUlfMTJGZDlYNDJxek5Ld3g2X2NIc3p6cUViRjJjNnhWRDhkMjlPdzgyR0xMeWpQVFJUSEhJblpWZDlwZkc3dHNkYXZ3OU1xMlBkeHQ1TDJTUnMxZG1nTFRLaG1YYllwc3pXWA?oc=5",
-     "tarih": "2026-12-18",
-     "baslik_tr": "ABD Nüfus Artışı Tarihin En Düşük Seviyesine Geriledi",
-     "ozet": "Trump yönetiminin göç kısıtlamaları ortamında ABD nüfus artış hızı kaydedilen en düşük seviyeye indi; bu durum iş gücü ve demografiyi doğrudan etkiliyor.",
+     "id": "8029274e2a",
+     "kaynak": "News-Medical",
+     "baslik": "Global health gaps in aging populations continue to widen - News-Medical",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnBwdFNlbFhoM1dzcFFYTU1uTDRVNlB1U1RGTE0wNXI3eGRPUUxzTU52M01ETkM5a0VaMnVNTm5hRXdYeXlHWTJDbl80WjdERHNuZGM4SnA2MUJGaGUzRlFLd192cnU3MGpDTmtMUzBjVnpPeUdiT3c2bi1McWw0MFJmMmZDeGNpZUtfS3pvajlwNHBGblZlMzJLc1FUWmRVNUNJMFd3WXY?oc=5",
+     "tarih": "2026-12-23",
+     "baslik_tr": "Yaşlanan Nüfuslarda Küresel Sağlık Uçurumu Genişlemeye Devam Ediyor",
+     "ozet": "News-Medical haberine göre yaşlanan dünya nüfusunda sağlık alanındaki küresel eşitsizlikler ve uçurumlar genişlemeyi sürdürüyor.",
      "onem": 3,
-     "bolge": "ABD",
-     "benzer": 2
-    },
-    {
-     "id": "08a6111034",
-     "kaynak": "Reuters",
-     "baslik": "Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUI1SnNnNl90SEJRNlFHcHBlS1pMTE5ET3pyT0toYWZBV1loY3FuV21oaGUzdFRLVlctMEFTcXhkMjBnYzFIQW1aQ3R6SkJranFDYmV4clJhaGExOXpHLVpJSzlxVTE2dkhVVUFqTmxVVVZrbTRHZEVFZlRwcXNyS2ZTdXNoemxmdzkxQ0R0U1h4U1hpMDVHR29uQkhPN2d1b3VZVHZSNWd5ZlB1Vm1ybjVyN3RRTjR0T3kwag?oc=5",
-     "tarih": "2026-12-17",
-     "baslik_tr": "S&P: Nüfus Yaşlanması Ülkelerin Kredi Notunu Düşürebilir",
-     "ozet": "Kredi derecelendirme kuruluşu S&P, nüfusların yaşlanmasının dünya genelinde devletlerin yüzde 75'inin kredi notunu riskli seviyeye itebileceği uyarısında bulundu.",
-     "onem": 2,
      "bolge": "Küresel"
     },
     {
-     "id": "29a0504a79",
-     "kaynak": "Facebook",
-     "baslik": "DW News. . As world leaders gather for the 2026 G20 Summit, China's status as a global superpower faces a big challenge: its population is aging and shrinking. Beijing's efforts to encourage women to have more children do not seem to be working. But they have a Plan B. Could it keep China's economy ",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYVNQTFpwOVN0V0Vib1QtckMzdWxVZ2RVUXlNRHlLYUlTT00tU3ItV0NfcnNwLWxldlVUVUc4ZExESkZLSUZadjNWSHhxUVFmRG95YjlVejRndW1sZGs5VnNDTFhaQy1DZTBNUG4tX1lIaFhvVi1IODA1TEkzTDlyY0hfa1MzcVVseXB6SVNUdzFCeXY2bmc5SnBTeUN3d1hIX2VCb3p6TWppRHprWWp4Y1MzZEVhWmhYN0kyeXhKeVN5TDdqWVUzdFhjTm54M3N5QzdmUmNIWENoY0dVMGFVQkdn?oc=5",
-     "tarih": "2026-12-14",
-     "baslik_tr": "Çin'in Yaşlanan Nüfusu Küresel Süper Güç Konumunu Tehdit Ediyor",
-     "ozet": "Çin'in azalan ve yaşlanan nüfusu karşısında kadınları çocuk doğurmaya teşvik politikaları yetersiz kalırken, Pekin alternatif planlar geliştirmeye çalışıyor.",
+     "id": "7cd16b311f",
+     "kaynak": "NPR Sağlık",
+     "baslik": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+     "tarih": "2026-12-23",
+     "baslik_tr": "ABD'de Ebeveynler Çocuklar İçin Yapay Zekâlı Oyuncaklardan Rahatsız",
+     "ozet": "Yapılan bir anket ebeveynlerin çoğunun yapay zekâlı oyuncaklardan rahatsız olduğunu gösterirken New York ve Kaliforniya bu oyuncakların satışını askıya aldı.",
+     "onem": 2,
+     "bolge": "ABD"
+    },
+    {
+     "id": "34d23d7cb6",
+     "kaynak": "NPR Sağlık",
+     "baslik": "Women are becoming grandmothers later. What that means for families",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+     "tarih": "2026-12-23",
+     "baslik_tr": "Kadınların Daha Geç Büyükanne Olmasının Aileler Üzerindeki Etkileri",
+     "ozet": "Yeni araştırmalar, kadınların daha geç yaşta büyükanne olmasının torun bakımına ve aile geçmişini aktarmaya daha az zaman bırakabileceğini gösteriyor.",
+     "onem": 2,
+     "bolge": "ABD"
+    },
+    {
+     "id": "caa179577b",
+     "kaynak": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+     "baslik": "China’s Marriage Markets Are Selling a Future Young People Don’t Want - The Diplomat – Asia-Pacific Current Affairs Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlZWdWhGZGtDTElsdzVmSVAzcWpldzRKWExoeDdtalFLenVMcVdoZHpYZk90bFUwTzdyaDVOUVhST28yWDhlYkhoUzFYWHNSSktDcGQ5QmtZZVkyQXVCRzMwWDhieEw3MjdLUlR3RXVrQjYyRUo5Y2pUWXZwQzNNaFZ4RUVPdUNHUTBBMWlqZlpyVTRnUExpS0F0ZnIwSUJ6VWc?oc=5",
+     "tarih": "2026-12-23",
+     "baslik_tr": "Çin'deki Evlilik Pazarları Gençlerin İstemediği Bir Geleceği Sunuyor",
+     "ozet": "Çin'de geleneksel evlilik pazarları varlığını korurken genç nüfusun bu beklentilere ve geleneksel evlilik modellerine ilgi göstermediği görülüyor.",
      "onem": 2,
      "bolge": "Çin"
+    },
+    {
+     "id": "2d6461b662",
+     "kaynak": "Anadolu Ajansı",
+     "baslik": "Europe’s looming care crisis: Who will look after its aging population?",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlBZQmxoWjQ3T21IU2w3VDZOR1FSQmlpTmVxVlpDZVRjejF4T0phb29Ubm1iUW1PUGRzR3l6QTAtczJlaTdsQXo0TlJuQXc0dTdCaHQ1QTB3aU5pY3FMaW9DUlc0SFQxMF94cklwbnVnRlJNbnpzQmJpOUJOODQteU13QVE2STZfc0tQOE1vWkNIMDhXdXRjNXV0NndPRER0NFdZaXJSVzQ?oc=5",
+     "tarih": "2026-12-23",
+     "baslik_tr": "Avrupa Yaşlanan Nüfusun Bakım Kriziyle Karşı Karşıya Kalıyor",
+     "ozet": "Avrupa, hızla yaşlanan nüfusuna kimin bakacağı konusunda derinleşen bir yaşlı bakım krizi ile karşı karşıya bulunuyor.",
+     "onem": 2,
+     "bolge": "Avrupa"
+    },
+    {
+     "id": "f221f6e959",
+     "kaynak": "BBC Sağlık",
+     "baslik": "Key baby checks carried out by less qualified staff in parts of England, analysis finds",
+     "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+     "tarih": "2026-12-22",
+     "baslik_tr": "İngiltere'de Bebek Kontrolleri Yetersiz Nitelikli Personel Tarafından Yapılıyor",
+     "ozet": "İngiltere'nin bazı bölgelerinde hayati önem taşıyan bebek kontrollerinin uzman sağlık ziyaretçileri yerine daha az nitelikli personel tarafından yapıldığı ortaya çıktı.",
+     "onem": 2,
+     "bolge": "Avrupa"
     }
    ]
   },
@@ -191,108 +221,110 @@
    "ad": "🌐 Teknoloji & jeopolitik",
    "ogeler": [
     {
-     "id": "a5c326d22c",
-     "kaynak": "SCMP Teknoloji",
-     "baslik": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
-     "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
-     "tarih": "2026-12-18",
-     "baslik_tr": "DeepSeek ve CXMT'nin ABD Kara Listesine Alınması Ticaret Ekibince Engellendi",
-     "ozet": "ABD Ticaret Bakanı Lutnick, DeepSeek ve CXMT firmalarının Çin ile yürütülen müzakereler gerekçesiyle ihracat kara listesine alınmasının engellendiğini açıkladı. Karar iki ülke arasındaki teknoloji rekabetini doğrudan ilgilendiriyor.",
-     "onem": 3,
-     "bolge": "ABD"
-    },
-    {
-     "id": "a8cde5b0fd",
+     "id": "90aff02431",
      "kaynak": "BBC Teknoloji",
-     "baslik": "TikTok fined €1.9bn and told to stop 'addictive features'",
-     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-     "tarih": "2026-12-17",
-     "baslik_tr": "TikTok'a Bağımlılık Yapıcı Özellikler Nedeniyle 1,9 Milyar Euro Ceza",
-     "ozet": "TikTok'a bağımlılık yaratan işlevlerini durdurması talimatı verilerek 1,9 milyar avro para cezası kesildi. Şirket karara itiraz edeceğini duyurdu.",
-     "onem": 3,
-     "bolge": "Avrupa"
-    },
-    {
-     "id": "d8be517719",
-     "kaynak": "SCMP Teknoloji",
-     "baslik": "EU slaps TikTok with record US$2 billion fine over alleged ‘addictive design’",
-     "url": "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design",
-     "tarih": "2026-12-17",
-     "baslik_tr": "AB'den TikTok'a Bağımlılık Yapan Tasarım Gerekçesiyle Rekor Ceza",
-     "ozet": "Avrupa Komisyonu, Dijital Hizmetler Yasası kapsamında bağımlılık yapıcı tasarım ve kullanıcı refahı riskleri nedeniyle TikTok'a 1,91 milyar avro para cezası kesti.",
-     "onem": 3,
-     "bolge": "Avrupa"
-    },
-    {
-     "id": "c1ed6b99db",
-     "kaynak": "PBS",
-     "baslik": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUNHTGZ0Tk9xUkRjZE5ra1lfQ2RWekRYSThiRk9vWmNYZWdVTGMwdmVMUHJoVE5fS1RTR1lYb0t0Nm5LYUhxcG9fQ0hLVkRqcEgwTXpmaDRtN2RmRzdIVS1DamlrRlA5bGxjSTAteG1NMHZHckhld2JxZ2R4SHlwRkdsakpuVWZ6OXJMaGktOFUweXFPNWd5dFNxVFJRTE1aN2RmQUtEeTk0Z3E3WHJRaTFKcFZia2pWa3NacVpzUVI?oc=5",
-     "tarih": "2026-12-16",
-     "baslik_tr": "Xi: Trump Çin'e Çip İhracatının Artabileceğini Söyledi",
-     "ozet": "Çin Devlet Başkanı Xi Jinping, Trump'ın ABD'nin Çin'e daha fazla bilgi işlem çipi ihraç edebileceğini söylediğini belirtti.",
+     "baslik": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "tarih": "2026-12-25",
+     "baslik_tr": "Çin'den ABD Çip Yasasına Karşı Küresel Ekonomik Kaos Uyarısı",
+     "ozet": "Çin, ABD'nin çip düzenlemesinin geniş çaplı bir ticaret savaşına ve küresel ekonomik kaosa yol açabileceği uyarısında bulundu.",
      "onem": 3,
      "bolge": "Küresel"
     },
     {
-     "id": "98a835cccc",
-     "kaynak": "SCMP Teknoloji",
-     "baslik": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-     "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
-     "tarih": "2026-12-19",
-     "baslik_tr": "Çinli Araştırmacı OpenAI Modeliyle Şifreleme Matematiği Çözdüğünü İddia Etti",
-     "ozet": "Tsinghua Üniversitesi'nden bir araştırmacı, web ve bitcoin şifreleme matematiğinde OpenAI yapay zekâsını kullandıktan sonra hesabı kapatıldı; çalışma ABD-Çin teknoloji kısıtlamaları tartışmasını alevlendirdi.",
-     "onem": 2,
-     "bolge": "Çin"
+     "id": "af6b786430",
+     "kaynak": "Modern Diplomacy",
+     "baslik": "Is Trump’s New AI Chip Law About to Trigger Another US-China Trade War?",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjZFTlhGQk9RMG5JdXcyaVVIZUJMa1JwTjJ6TFdjRWpQU1lpNGIzWFZoZmx1MUJtcUpDLVVJUVVFTEN6M1MzUHY2WHBIenNPVGhJSnJFTVR3TzlKOWRhcTNvekEzMll4QnNySkpFV21pY2NRRzgwMDFYT1RFdHRyVGdkTFVPRWNQcS1oSGlIZ2I2aFdEZ055NXNJT0Z3QXEtTU11Tlk1VmZhSzkz?oc=5",
+     "tarih": "2026-12-25",
+     "baslik_tr": "Trump'ın Yeni Yapay Zekâ Çip Yasası ABD-Çin Ticaret Savaşını Tetikleyebilir",
+     "ozet": "ABD'de çıkarılan yeni yapay zekâ çip yasasının, Washington ve Pekin arasında yeni bir teknoloji ve ticaret savaşını başlatabileceği belirtiliyor.",
+     "onem": 3,
+     "bolge": "ABD",
+     "benzer": 1
     },
     {
-     "id": "78c5629a79",
-     "kaynak": "SCMP Teknoloji",
-     "baslik": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
-     "tarih": "2026-12-18",
-     "baslik_tr": "ABD'den Çin'e Çip Kaçakçılığı Gerekçesiyle Yeni Kara Liste Kararı",
-     "ozet": "ABD Ticaret Bakanlığı, Çin'e çip kaçakçılığını önleme ve ulusal güvenlik gerekçesiyle Megaspeed'in Endonezya birimi dahil 47 kuruluşu ticaret kara listesine ekledi.",
-     "onem": 2,
+     "id": "bc9b2c5517",
+     "kaynak": "Israel Hayom",
+     "baslik": "Trump to sign bill restricting China's access to sensitive US chip technology",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80QnFUSXhtbUpiSmlJOEZYWTlRMURfUTU4cFFqOG9kbWpyQjBaQXdTOUQyYlZUaENPbkhRWi1ueGJiRzVjMnZYSWQxOXl0ZlhxSHZ3WDAtVGN4YmNHSWFXamhONWFmR1JNSlllT09uanNpMTdSTjNsZlZvWkYwUQ?oc=5",
+     "tarih": "2026-12-25",
+     "baslik_tr": "Trump ABD'nin Hassas Çip Teknolojisine Çin'in Erişimini Kısıtlayan Yasayı İmzalayacak",
+     "ozet": "Trump, Çin'in hassas ABD çip teknolojisine erişimini kısıtlayan yasa tasarısını imzalamaya hazırlanıyor.",
+     "onem": 3,
      "bolge": "ABD"
+    },
+    {
+     "id": "2368b4299d",
+     "kaynak": "SCMP Çin",
+     "baslik": "Trump signals selective China chip curbs, Beijing vows to retaliate",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
+     "tarih": "2026-12-25",
+     "baslik_tr": "ABD Çin'e Yapay Zekâ Çip Kısıtlamalarını Artırıyor, Pekin Misilleme Uyardı",
+     "ozet": "Donald Trump Çin'in gelişmiş yapay zekâ çiplerine erişimini kısıtlayan kararları işaret ederken Pekin misilleme tehdidinde bulundu.",
+     "onem": 3,
+     "bolge": "ABD"
+    },
+    {
+     "id": "f9ec75512a",
+     "kaynak": "Bloomberg.com",
+     "baslik": "China Extends US Trade Truce, Delaying Showdown Over Chips",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5",
+     "tarih": "2026-12-24",
+     "baslik_tr": "Çin ABD İle Ticaret Ateşkesini Uzatarak Çip Hesaplaşmasını Erteledi",
+     "ozet": "Çin, ABD ile arasındaki ticaret ateşkesini uzatarak çip sektöründeki gerilimi ve hesaplaşmayı erteledi.",
+     "onem": 3,
+     "bolge": "Çin",
+     "benzer": 2
+    },
+    {
+     "id": "80c8c163cb",
+     "kaynak": "BBC",
+     "baslik": "US and China agree to extend trade truce by six months",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
+     "tarih": "2026-12-24",
+     "baslik_tr": "ABD ve Çin Ticaret Ateşkesini Altı Ay Uzatmak İki Tarafça Kabul Edildi",
+     "ozet": "ABD ve Çin, aralarındaki ticaret ateşkesini altı ay daha uzatma konusunda anlaşmaya vardıklarını duyurdu.",
+     "onem": 3,
+     "bolge": "Küresel"
     }
    ]
   }
  },
  "brifing": {
-  "giris": "Bu hafta küresel sağlık ve teknoloji gündeminde çocukluk çağı aşı politikaları, nöroteknolojik klinik uygulamalar ve dijital platform denetimleri öne çıktı. ABD'deki aşı komisyonu liderliği değişikliği, Çin'deki ilk ticari beyin implantı uygulaması ve Avrupa Birliği'nin dijital bağımlılık gerekçeli yaptırımları haftanın en kritik başlıkları arasında yer aldı.",
+  "giris": "Bu hafta küresel sağlık ve teknoloji gündeminde salgın hastalıklarla mücadele planları, sağlık pazarındaki rekabet düzenlemeleri ve yenilikçi tıp teknolojileri öne çıktı. Ayrıca yaşlanan nüfus yapısı ve küresel ticaret ilişkileri alanında önemli gelişmeler kaydedildi.",
   "ana_basliklar": [
    {
-    "baslik": "ABD Çocuk Aşıları Danışma Komisyonu Yönetimine Aşı Karşıtları Seçildi",
-    "aciklama": "ABD Sağlık Bakanlığı Çocuk Aşıları Danışma Komisyonu (ACCV), oy birliğiyle komisyonu yönetmek üzere 2 aşı şüphesini/karşıtını başkanlığa seçti. Bu kararın ABD çocukluk çağı aşı politikalarını doğrudan etkileyebileceği belirtiliyor.",
+    "baslik": "CDC ABD'de Kızamığı Ortadan Kaldırma Planını Açıkladı",
+    "aciklama": "ABD'de kızamık vakalarının 10.000'e yaklaşması ve 22 kişinin ölmesinin ardından CDC yeni bir plan hazırladı. Açıklanan plan, ülkenin kaybettiği kızamığı elimine etme statüsünü geri kazanmayı hedefliyor.",
     "kaynaklar": [
      {
-      "ad": "MedPage Today",
-      "url": "https://www.medpagetoday.com/infectiousdisease/vaccines/124360"
-     }
-    ]
-   },
-   {
-    "baslik": "Çin'de İlk Ticari Beyin İmplantı Hastalara Uygulanmaya Başlandı",
-    "aciklama": "Çin'de ticari kullanıma onaylı ilk beyin implantı hastalara uygulanmaya başlandı. Beyin-bilgisayar arayüzündeki bu gelişme sayesinde dejeneratif hastalığa sahip 1 bireyin yeniden konuşabilmesi sağlandı.",
-    "kaynaklar": [
-     {
-      "ad": "SCMP Teknoloji",
-      "url": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race"
-     }
-    ]
-   },
-   {
-    "baslik": "AB'den TikTok'a Bağımlılık Yapan Tasarım Gerekçesiyle Rekor Ceza",
-    "aciklama": "Avrupa Komisyonu, Dijital Hizmetler Yasası kapsamında bağımlılık yapıcı tasarım ve kullanıcı refahı riskleri nedeniyle TikTok'a 1,91 milyar avro para cezası kesti. Şirkete bağımlılık yaratan işlevleri durdurma talimatı verilirken, TikTok karara itiraz edeceğini açıkladı.",
-    "kaynaklar": [
-     {
-      "ad": "BBC Teknoloji",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+      "ad": "NPR Sağlık",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases"
      },
      {
-      "ad": "SCMP Teknoloji",
-      "url": "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design"
+      "ad": "NPR Sağlık",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s"
+     }
+    ]
+   },
+   {
+    "baslik": "İtalyan Düzenleyici Kurum 4 İlaç Şirketine Rekabet Cezası Verdi",
+    "aciklama": "İtalyan düzenleyiciler Novartis, Genentech, Samsung ve Biogen'in göz ilaçları pazarını bölüşmek için yasadışı anlaşma yaptığını tespit etti. Bu tespit doğrultusunda söz konusu 4 ilaç şirketine rekabet ihlali cezası verildi.",
+    "kaynaklar": [
+     {
+      "ad": "STAT News",
+      "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss"
+     }
+    ]
+   },
+   {
+    "baslik": "Çin'de Kanser İlaç Testlerini Hızlandıran Robotik Sistem Geliştirildi",
+    "aciklama": "Çinli bilim insanları, hastanın kendi tümör hücrelerini canlı tutan robotik bir platform geliştirdi. Bu yeni sistem, en etkili kanser ilacını günler içinde tespit edebilmeyi sağlıyor.",
+    "kaynaklar": [
+     {
+      "ad": "SCMP Çin",
+      "url": "https://www.scmp.com/news/china/science/article/3379363/chinese-robot-lab-raises-hope-faster-cancer-drug-tests-using-patients-own-tumour-cells"
      }
     ]
    }
@@ -304,7 +336,13 @@
  "aday": 200,
  "ana_model": "gemini-flash-latest",
  "model_kullanimi": {
-  "gemini-flash-latest": 11
+  "gemini-flash-latest": 2,
+  "gemini-3.7-flash": 1,
+  "gemini-3.6-flash": 8
  },
- "model_notlari": []
+ "model_notlari": [
+  "gemini-flash-latest: yoğun",
+  "gemini-3.7-flash: günlük kota dolu",
+  "gemini-flash-latest: günlük kota dolu"
+ ]
 }
